@@ -1,0 +1,44 @@
+{
+  "revise": "修改",
+  "archive": "存檔",
+  "browse": "瀏覽",
+  "reorganize": "重整",
+
+  "employee_number": "員工編號",
+  "employee_name": "員工名稱",
+  "department": "部門",
+  "full_engname": "英文全名",
+  "user_id": "使用者代號",
+  "password": "使用者密碼",
+  "position": "職務",
+  "direct_supervisor": "直屬上司",
+  "id_number": "身分證號",
+  "dateofbirth": "出生日期",
+  "age": "年齡",
+  "gender": "性別",
+  "marital_status": "婚姻狀況",
+  "contact_phone": "連絡電話",
+  "mobile": "手機",
+  "notes": "備註",
+  "household_address": "戶籍地址",
+  "contact_address": "聯絡地址",
+  "email": "E-Mail",
+  "employment_status": "任職狀態",
+  "start_date": "到職日",
+  "end_date": "離職日"
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+}

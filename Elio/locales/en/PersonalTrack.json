@@ -1,0 +1,15 @@
+{
+  "title": "Individual sign-off tracking",
+  "entertitle": "Please enter a title",
+  "Query": "Query",
+
+  "Nature": "Nature",
+  "OrderType": "Order Type",
+  "OrderNumber": "Order Number",
+  "ApprovalStage": "Approval Stage",
+  "Subject": "Subject",
+  "ApprovalAgent": "Approval Agent",
+  "FormDate": "Form Date",
+  "page": "Show ",
+  "perpage": "per page "
+}

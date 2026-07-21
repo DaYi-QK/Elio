@@ -1,0 +1,23 @@
+{
+  "filldata": "Please fill form below",
+  "empcode": "Employee Code",
+  "birthday": "Birthday",
+  "ex": "Ex:",
+  "pass": "Password",
+  "cfmpass": "Confirm password",
+  "matchpass": "Password matched",
+  "mismatch": "Password mismatch",
+  "save": "Save",
+  "return": "Return",
+
+
+  "restitle": "Link zalo account",
+
+  "alert_empno_empty": "Employee number is empty, please enter employee number!",
+  "alert_birth_empty": "Date of birth is empty, please enter date of birth!",
+  "alert_pwd_empty": "Password is empty, please enter password!",
+  "alert_pwd2_empty": "Password confirmation is empty, please confirm password!",
+  "alert_pwd_mismatch": "Passwords do not match, please re-enter!",
+  "alert_register_success": "Registration successful, please login with your account!"
+
+}

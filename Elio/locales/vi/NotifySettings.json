@@ -1,0 +1,22 @@
+{
+  "managenotify": "Quản lý thông báo",
+  "all": "Tất cả",
+  "publish": "Bật",
+  "unpublish": "Tắt",
+  "search": "Nhập để tìm kiếm",
+  "delete": "Xóa",
+  "addnew": "Thêm mới",
+  "iswork": "Đang làm việc",
+  "department": "Bộ phận",
+  "titlenotify": "Tiêu đề",
+  "status": "Trạng thái",
+  "publishdate": "Ngày xuất bản",
+  "createdate": "Ngày tạo",
+  "showperpage": "Hiển thị mỗi trang",
+
+  "select_item": "Vui lòng chọn dữ liệu muốn xóa!",
+  "delete_item": "Bạn có chắc muốn xóa những thông báo này?",
+
+  "alert_notallow": "Không có quyền！",
+  "update_success": "Cập nhật thành công！"
+}

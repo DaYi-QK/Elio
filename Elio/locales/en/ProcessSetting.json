@@ -1,0 +1,35 @@
+﻿{
+  "revise": "Revise",
+  "archive": "archive",
+  "browse": "Browse",
+  "reorganize": "Reorganize",
+
+  "process_role": "Process role",
+
+  "direct_supervisor": "Direct Supervisor",
+  "department_supervisor": "Department Supervisor",
+  "department_position": "Department Position",
+  "department_member": "Department Member",
+  "employee": "Employee",
+  "applicant": "Applicant",
+
+  "approval_type": "Approval Type",
+  "please_select": "Please Select",
+  "approve_disapprove": "1. Approve / Disapprove",
+  "agree_disagree": "2. Agree / Disagree",
+  "notification": "3. Notification",
+
+  "notice": "※Please select the process item on the left, right-click the mouse on the corresponding position and fill in the appropriate process position",
+
+  "form_filler": "Form filler",
+  "expand": "Expand",
+  "collapse": "Collapse",
+
+  "str_of_sign": "String of signatures",
+  "notify": "Notify",
+  "finish": "Finish"
+
+
+
+
+}

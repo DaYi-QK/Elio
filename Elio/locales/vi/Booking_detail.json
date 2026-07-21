@@ -1,0 +1,50 @@
+{
+  "save": "Lưu",
+  "reject": "Hủy đặt lịch",
+  "confirm": "Hoàn tất/Xác nhận",
+  "bookingno": "Mã đặt lịch",
+  "purpose": "Mục đích",
+  "datetime": "Ngày & Giờ",
+  "meetpeople": "Người gặp",
+  "room": "Phòng",
+  "room.hintHours": "Thời gian",
+
+  "company": "Tên công ty",
+  "name": "Người liên hệ",
+  "phone": "Số điện thoại",
+  "email": "E-mail",
+  "otherpeople": "Người đi cùng",
+
+  "vehicletype": "Loại xe",
+  "vehiclecumber": "Biển số xe",
+  "customername": "Tên khách hàng",
+  "customerID": "CCCD/Hộ chiếu",
+  "customerIDhint": "※Cung cấp số giấy tờ tùy thân (số chứng minh nhân dân/số hộ chiếu) cần điền khi ra vào trong ngày.",
+  "note": "Khác",
+  "IsTruck": "Xe tải",
+  
+  "welcome": " Xin chào Ông/Bà ",
+  "address": "Địa chỉ",
+  "phonecompany": "Điện thoại",
+  "detail": "Chi tiết",
+  "date": "Ngày",
+  "time": "Thời gian",
+  "status": "Trạng thái",
+  "info": "Khi đến nơi, vui lòng xuất trình mã QR bên dưới",
+  "send": "Xác nhận và gửi email",
+
+  "subjectmail": "Cập nhật trạng thái Đặt lịch",
+  "subjectcancel": "Thông báo hủy đặt lịch booking ",
+  "sttcancel": "Đã hủy",
+
+  "txtsuccess": "Đặt lịch thành công",
+  "close": "Đóng",
+
+
+  "statusConfirm": "【Trạng thái: Đã duyệt】",
+  "alert.emailSent": "Gửi email thành công",
+  "alert.emailFailed": "Gửi email thất bại",
+
+  "email.invalid": "Email sai định dạng!",
+  "email.duplicated": "Email bị trùng!"
+}

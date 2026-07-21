@@ -1,0 +1,44 @@
+{
+  "browse": "瀏覽",
+  "archive": "存檔",
+  "reorganize": "重整",
+
+  "doc_type": "單別",
+  "table_name": "資料表名稱",
+  "main_category": "主目錄類別",
+  "sub_category": "次目錄類別",
+  "importance": "重要性",
+  "please_select": "請選擇",
+  "low": "低",
+  "normal": "普通",
+  "high": "高",
+  "custom_subject": "自訂主旨",
+  "disable_custom_subject": "不使用自訂主旨",
+  "notes": "備註",
+
+  "single_head": "單頭",
+
+  "serial_number": "序號",
+  "primary_key": "主鍵",
+  "custom_field_title": "自訂欄位標題",
+  "custom_field_name": "自訂欄位名稱",
+  "display_order": "顯示順序",
+  "is_enabled": "是否啟用",
+  "is_required": "是否必填",
+  "control_type": "控制項類型",
+  "data_type": "資料類型",
+  "field_length": "欄位長度",
+  "decimal_places": "小數位數",
+  "default_value": "預設值",
+  "is_editable": "是否可編輯",
+  "validation_rule": "驗證規則",
+  "validation_message": "驗證規則提示訊息",
+  "custom_field_options": "自訂欄位選項",
+
+  "single": "單身"
+
+
+
+
+
+}

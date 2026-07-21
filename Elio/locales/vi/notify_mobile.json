@@ -1,0 +1,28 @@
+{
+  "an_info": "Thông tin thông báo",
+  "keyword": "Tìm kiếm",
+  "enterTitle": "Nhập tiêu đề",
+  "createby": "Người tạo",
+
+  "title": "Tiêu đề",
+  "datepublish": "Xuất bản",
+  "view": "Xem",
+
+  "latestAnn": "Thông báo mới nhất",
+  "nodata": "Không có thông báo", 
+
+
+
+  "showperpage": "Số lượng hiển thị",
+  "menu_category": "Menu",
+
+  "notify_settings": "Thiết lập nhận thông báo",
+  "notifications": "Thông báo",
+  "nothavenotify": "Không có thông báo nào.",
+
+  "note": "Đưa mã QR vào khung xanh", 
+  "result": "Kết quả quét:", 
+  "openlink": "Mở link", 
+  "scanagain": "Quét lại"
+
+}

@@ -1,0 +1,37 @@
+{
+  "revise": "修改",
+  "archive": "存檔",
+  "browse": "瀏覽",
+  "reorganize": "重整",
+
+  "process_role": "流程角色",
+
+  "direct_supervisor": "直屬主管",
+  "department_supervisor": "部門主管",
+  "department_position": "部門職務",
+  "department_member": "部門成員",
+  "employee": "員工",
+  "applicant": "申請人",
+
+  "approval_type": "簽核種類",
+  "please_select": "請選擇",
+  "approve_disapprove": "1.准、不准",
+  "agree_disagree": "2.同意、不同意",
+  "notification": "3.通知",
+
+  "notice": "※請選擇左邊的流程項目，在對應位置上滑鼠右鍵填入適當流程位置",
+
+  "form_filler": "填表人",
+  "expand": "展開",
+  "collapse": "收合",
+
+  "str_of_sign": "串簽",
+  "notify": "通知",
+  "finish": "結束"
+
+
+
+
+
+
+}

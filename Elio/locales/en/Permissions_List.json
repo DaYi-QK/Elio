@@ -1,0 +1,14 @@
+{
+  "add": "Add New",
+  "enterTitle": "Please enter a title",
+  "Query": "Query",
+
+  "account": "Account",
+  "name": "Name",
+  "created_time": "Created Time",
+  "modified_by": "Modified By",
+  "modified_time": "Modified Time",
+
+  "page": "Show ",
+  "perpage": "per page "
+}

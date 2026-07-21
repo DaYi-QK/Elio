@@ -1,0 +1,15 @@
+{
+  "new": "新增",
+  "browse": "瀏覽",
+  "reorganize": "重整",
+
+  "doc_type": "單別",
+  "table_name": "資料表名稱",
+  "main_category": "主目錄類別",
+  "sub_category": "次目錄類別",
+
+  "checkbox": "預設開啟所有使用者權限",
+  "itemname_en": "英文名稱",
+  "itemname_vi": "越南人名"
+
+}

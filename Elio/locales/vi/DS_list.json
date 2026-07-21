@@ -1,0 +1,63 @@
+{
+  "export": "Xuất file",
+  "delete": "Xóa",
+  "enterTitle": "Điền từ khóa của bạn",
+
+  "th-Sort": "Sắp xếp",
+  "th-DeliveryNo": "Mã giao hàng",
+  "th-date": "Ngày",
+  "th-companyname": "Công ty",
+  "th-goods": "Loại hàng",
+  "th-Headcount": "Người đi cùng",
+  "th-Status": "Trạng thái",
+  "th-security": "Bảo vệ",
+  "th-InOut": "Vào/Ra",
+  "th-Scanner": "Người quét",
+  "th-userreceived": "Nhân viên nhận hàng",
+
+
+  "th-timein": "Giờ vào",
+  "th-ImageIn": "Ảnh vào",
+  "th-timereceived": "Giờ nhận hàng",
+  "th-ReceiptImage": "Ảnh nhận",
+  "th-timeout": "Giờ ra",
+
+  "delivery": {
+    "status": {
+      "pending": "Đang chờ",
+      "in": "Đã đến",
+      "received": "Đã nhận",
+      "out": "Đã rời đi"
+    }
+  },
+
+  "page": "Hiển thị mỗi ",
+  "perpage": "trang",
+
+
+  "modalDeliveryId": "Mã giao hàng",
+  "modalCompany": "Công ty",
+  "modalDriverName": "Tài xế",
+  "modalDriverPhone": "Điện thoại",
+  "modalDriverID": "ID/CCCD",
+  "modalStatus": "Trạng thái",
+  "modalOtherPerson": "Người đi cùng",
+  "modalVehicleNumber": "Biển số xe",
+  "modalGoods": "Loại hàng",
+  "closebtn": "Đóng",
+  "deliveryStatus": {
+    "0": "Đang chờ",
+    "1": "Đã đến",
+    "2": "Đã nhận",
+    "3": "Đã rời đi"
+  },
+  "modalReceiptImage": "Nhận hàng",
+  "modalOtherImage": "Vào cổng",
+  "imagenull": "Trống",
+
+
+  "alert_notallow": "Không có quyền！",
+  "alert_waiting": "Đang xuất excel vui lòng chờ đến khi tải xong！"
+
+
+}

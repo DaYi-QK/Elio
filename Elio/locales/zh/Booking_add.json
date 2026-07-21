@@ -1,0 +1,62 @@
+{
+  "save": "申請",
+
+  "bookingno": "預約編號",
+  "purpose": "拜訪目的",
+  "datetime": "日期與時間",
+  "meetpeople": "拜訪對象",
+  "room": "會議室",
+  "room.hintDays": "可用日",
+  "room.hintHours": "時段",
+
+  "company": "公司名稱",
+  "name": "聯絡人",
+  "phone": "聯絡電話",
+  "email": "E-mail",
+  "otherpeople": "同行人員",
+  "tooltext": "新增同行人員",
+
+  "name2": "姓名",
+  "email2": "E-mail",
+  "email.invalid": "電子郵件格式無效",
+  "email.duplicated": "郵件已寄至主聯絡人信箱",
+  "email.duplicated2": "重複的電子郵件",
+
+  "welcome": "先生/女士 您好",
+  "address": "地址",
+  "phonecompany": "聯絡電話 ",
+  "detail": "詳細資訊",
+  "date": "預約日期",
+  "time": "預約時間",
+  "status": "狀態 ",
+  "txtsuccess": "申請成功",
+  "close": "關閉",
+
+
+
+  "department": "部門 ",
+  "return": "取消",
+  "select": "儲存",
+
+  "dow": {
+    "symbol": {
+      "1": "一",
+      "2": "二",
+      "3": "三",
+      "4": "四",
+      "5": "五",
+      "6": "六",
+      "7": "日"
+    }
+  },
+  "vehicletype": "車輛類型",
+  "vehiclecumber": "車牌號碼",
+  "customername": "客戶名稱",
+  "customerID": "身分證/護照號碼",
+  "note": "其他",
+  "IsTruck": "卡車",
+
+
+  "statusChange": "【狀態變更：待審核】"
+
+}

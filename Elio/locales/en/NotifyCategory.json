@@ -1,0 +1,29 @@
+{
+  "anncat_title": "Setting Type of Notify",
+  "all": "Status",
+  "enable": "Enable",
+  "disable": "Disable",
+  "search": "Type to search",
+  "delete": "Delete",
+  "addnew": "Add new",
+
+  "status": "Status",
+  "typecode": "Type code",
+  "typename": "Type name",
+  "department": "Department",
+  "sort": "Sort",
+  "createdate": "Create Date",
+  "editdate": "Modify Date",
+
+  "showperpage": "Show per page",
+
+  "update_success": "Update successfully",
+
+  "alert.notallow": "Don't have permissions",
+
+  "confirm_select": "Please choose item to delete.",
+  "confirm_delete": "Are you sure want delete this item?"
+
+
+
+}

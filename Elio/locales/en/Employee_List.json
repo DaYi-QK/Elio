@@ -1,0 +1,16 @@
+{
+  "enterTitle": "Please fill title",
+  "Query": "Query",
+
+  "employee_id": "Employee ID",
+  "employee_name": "Employee Name",
+  "department_name": "Department Name",
+  "job_title": "Job Title",
+  "gender": "Gender",
+  "created_time": "Created Time",
+  "modified_by": "Modified By",
+  "modified_time": "Modified Time",
+
+  "page": "Show ",
+  "perpage": "per page "
+}

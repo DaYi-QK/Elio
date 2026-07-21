@@ -1,0 +1,19 @@
+{
+  "title": "Đăng nhập người dùng",
+  "register": "Đăng ký tài khoản mới",
+  "res_zalo": "Đăng ký Zalo",
+  "zaloqr": "Quét mã QR để đăng ký",
+  "url": "Đường dẫn",
+  "copy": "Sao chép",
+  "login_with_zalo": "Đăng nhập bằng Zalo",
+  "userid": "Tên người dùng",
+  "password": "Mật khẩu",
+  "validatecode": "Mã xác nhận",
+  "multilanguge": "Chọn ngôn ngữ",
+  "savelogin": "Lưu đăng nhập",
+  "login": "Đăng nhập",
+  "linelogin": "Đăng nhập Line",
+  "enterAccount": "Nhập tài khoản của bạn",
+  "enterPassword": "Nhập mật khẩu của bạn",
+  "entervalidcode": "Nhập mã xác nhận"
+}

@@ -1,0 +1,30 @@
+{
+  "week_prefix": "Tuần",
+  "all_day": "Cả ngày",
+  "view_week": "Tuần",
+  "view_day": "Ngày",
+  "btn.add": "+ Thêm mới",
+
+  "tt_info": "Thông tin sự kiện",
+  "tt_title": "Tiêu đề",
+  "tt_dept": "Phòng ban",
+  "tt_start": "Bắt đầu",
+  "tt_end": "Kết thúc",
+
+  "alert.notallow": "Không có quyền！",
+  "confirm_delete": "Bạn có chắc chắn muốn xóa sự kiện này?",
+  "delete_success": "Đã xóa sự kiện thành công!",
+  "delete_fail": "Lỗi: Không thể xóa sự kiện này.",
+
+  "alert.empty_title": "Vui lòng nhập tiêu đề!",
+  "update_success": "Đã cập nhật sự kiện thành công!",
+  "update_fail": "Lỗi: Không thể cập nhật sự kiện.",
+
+  "btn.edit": "Chỉnh sửa",
+  "btn.delete": "Xóa",
+  "btn.save": "Lưu",
+  "btn.cancel": "Hủy",
+
+  "tt_content": "Nội dung"
+
+}

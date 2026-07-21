@@ -1,0 +1,14 @@
+{
+  "title": "Theo dõi ký tên cá nhân",
+  "entertitle": "Vui lòng nhập tiêu đề",
+  "Query": "Truy vấn",
+  "Nature": "Tính chất",
+  "OrderType": "Loại đơn hàng",
+  "OrderNumber": "Số đơn hàng",
+  "ApprovalStage": "Giai đoạn phê duyệt",
+  "Subject": "Chủ đề",
+  "ApprovalAgent": "Đại lý phê duyệt",
+  "FormDate": "Ngày biểu mẫu",
+  "page": "Hiển thị ",
+  "perpage": "mỗi trang "
+}

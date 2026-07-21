@@ -1,0 +1,22 @@
+{
+  "notify_content_title": "Nội dung thông báo",
+
+  "notify": "Thông báo",
+
+  "viewcount": "Đã đọc",
+  "datepublish": "Ngày phát",
+  "back": "Trở về",
+  "markread": "Đánh dấu là đã đọc",
+  "alert.asread": "Đánh dấu là đã đọc thành công",
+  "asread": "Đã đọc",
+
+  "notify_settings": "Thiết lập nhận thông báo",
+  "notifications": "Thông báo",
+  "nothavenotify": "Không có thông báo nào.",
+
+  "note": "Đưa mã QR vào khung xanh", 
+  "result": "Kết quả quét:", 
+  "openlink": "Mở link", 
+  "scanagain": "Quét lại"
+
+}

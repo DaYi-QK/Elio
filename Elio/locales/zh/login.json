@@ -1,0 +1,20 @@
+{
+  "title": "會員登入！",
+  "register": "新會員綁定註冊",
+  "res_zalo": "Zalo註冊",
+  "zaloqr": "掃描 QRcode 註冊",
+  "url": "註冊網址",
+  "copy": "複製",
+  "login_with_zalo": "使用 Zalo 登入",
+  "userid": "帳號",
+  "password": "密碼",
+  "validatecode": "驗證碼",
+  "multilanguge": "選擇語言",
+  "savelogin": "記住帳號密碼",
+  "login": "登入",
+  "linelogin": "Line登入",
+  "enterAccount": "請輸入帳號",
+  "enterPassword": "請輸入密碼",
+  "entervalidcode": "請輸入驗證碼"
+
+}

@@ -1,0 +1,65 @@
+{
+  "export": "Export",
+  "delete": "Delete",
+  "enterTitle": "Type your keyword",
+
+  "th-Sort": "Sort",
+  "th-DeliveryNo": "Delivery No.",
+  "th-date": "Date",
+  "th-companyname": "Company",
+  "th-goods": "Goods type",
+  "th-Headcount": "Other person",
+  "th-Status": "Status",
+  "th-security": "Security",
+  "th-InOut": "In/Out",
+  "th-Scanner": "Scanner",
+  "th-userreceived": "Receiver",
+
+
+  "th-timein": "Time In",
+  "th-ImageIn": "Image In",
+
+  "th-timereceived": "Time Received",
+  "th-ReceiptImage": "Receipt Image",
+
+  "th-timeout": "Time out",
+
+  "delivery": {
+    "status": {
+      "pending": "Waiting",
+      "in": "Arrived",
+      "received": "Received",
+      "out": "Leave"
+    }
+  },
+
+  "page": "Show ",
+  "perpage": "page",
+
+
+  "modalDeliveryId": "Delivery ID",
+  "modalCompany": "Company",
+  "modalDriverName": "Driver",
+  "modalDriverPhone": "Phone",
+  "modalDriverID": "ID/PassPort",
+  "modalStatus": "Status",
+  "modalOtherPerson": "Other person",
+  "modalVehicleNumber": "VehicleNumber",
+  "modalGoods": "Goods type",
+  "closebtn": "Close",
+  "deliveryStatus": {
+    "0": "Waiting",
+    "1": "Arrived",
+    "2": "Received",
+    "3": "Leave"
+  },
+  "modalReceiptImage": "Receipt Image",
+  "modalOtherImage": "Other Image",
+  "imagenull": "No image",
+
+
+  "alert_notallow": "Dont have permission！",
+  "alert_waiting": "Exporting to Excel. Please wait until the download is complete！"
+
+
+}

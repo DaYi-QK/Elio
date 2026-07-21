@@ -1,0 +1,23 @@
+{
+  "typename": "Nhóm",
+  "cancel": "Hủy",
+  "upload": "Gửi",
+  "file": "Tải lên tệp",
+  "choosefile": "Chọn tệp",
+  "nofile": "Không có tệp được chọn",
+  "allowfile": "Loại tệp",
+  "preview": "Xem trước",
+  "nodata": "Chưa tải lên tệp",
+
+  "filecode": "Mã tài liệu",
+  "filename": "Tên tài liệu",
+  "download": " Tải xuống",
+  "alert.notallow": "Bạn không có quyền tải xuống tài liệu này!",
+
+    "confirmupload": "Xác nhận tiếp tục cập nhật",
+    "askconfirm": "Bạn có còn đang chỉnh sửa tài liệu này không?",
+    "btncontinue": "Tiếp tục",
+    "stop": "Dừng"
+
+
+}

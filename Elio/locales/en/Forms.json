@@ -1,0 +1,14 @@
+{
+  "new": "New",
+  "browse": "Browse",
+  "reorganize": "Reorganize",
+
+  "doc_type": "Document Type",
+  "table_name": "Table Name",
+  "main_category": "Main Category",
+  "sub_category": "Sub Category",
+
+  "checkbox": "All user permissions are enabled by default",
+  "itemname_en": "English name",
+  "itemname_vi": "Vietnamese name"
+}

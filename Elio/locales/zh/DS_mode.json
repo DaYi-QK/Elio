@@ -1,0 +1,33 @@
+{
+  "loginzalo": "使用 Zalo 登入",
+
+  "save": "儲存",
+  "reject": "取消預約",
+  "confirm": "完成/已確認",
+
+  "deliveryno": "運送編號",
+  "subject": "拜訪目的",
+
+  "company": "公司名稱",
+  "drivername": "客戶名稱",
+  "driverID": "證件號碼",
+  "phone": "電話號碼（客戶）",
+  "email": "電子郵件（非必填）",
+  "vehiclecumber": "車牌號碼",
+  "goods": "商品類型",
+  "otherperson": "同行人數（請輸入數量）",
+  
+  "IDhint": "※提供當天出入時要填寫的證件號碼（身分證／護照號碼）",
+
+
+  "email.invalid": "电子邮件格式错误！",
+  "email.duplicated": "邮件重复发送！",
+
+  
+  "showQR": "請向保全出示此 QR 碼",
+  "warningtext": "※ 請先截圖或下載此 QR 碼，關閉後將會消失",
+  "btnDownload": "下載",
+  "labeldownload": "長按 QR Code 進行下載",
+
+  "close": "關閉"
+}

@@ -1,0 +1,17 @@
+{
+  "return": "Trở về",
+  "save": "Lưu",
+  "enable": "Bật",
+  "room": "Tên phòng họp",
+  "avaible": "Ngày",
+  "mon": "T2",
+  "tue": "T3",
+  "web": "T4",
+  "thu": "T5",
+  "fri": "T6",
+  "sar": "T7",
+  "sun": "CN",
+  "time": "Giờ mở",
+  "capacity": "Sức chứa",
+  "number": "Chỉ nhập số"
+}

@@ -1,0 +1,22 @@
+{
+  "f-w-apr": "待簽核表單",
+  "Nature": "性質",
+  "OrderType": "單別",
+  "OrderNumber": "單號",
+  "ApprovalStage": "簽核階段",
+  "Applicant": "申請人員",
+  "Subject": "主旨",
+  "ApprovalAgent": "簽核代理人",
+  "FormDate": "填表日期",
+  "page": "每頁顯示 ",
+  "perpage": "筆 ",
+
+  "ReturnForm": "退回表單",
+
+  "ReturnNode": "退回關卡",
+  "ReturnPerson": "退回人員",
+
+  "ReturnDate": "退回日期"
+
+
+}

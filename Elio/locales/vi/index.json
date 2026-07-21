@@ -1,0 +1,17 @@
+{
+  "f-w-apr": "Biểu mẫu chờ phê duyệt",
+  "Nature": "Tính chất",
+  "OrderType": "Loại đơn hàng",
+  "OrderNumber": "Số đơn hàng",
+  "ApprovalStage": "Giai đoạn phê duyệt",
+  "Applicant": "Người nộp đơn",
+  "Subject": "Chủ đề",
+  "ApprovalAgent": "Đại lý phê duyệt",
+  "FormDate": "Ngày biểu mẫu",
+  "page": "Hiển thị ",
+  "perpage": "mỗi trang ",
+  "ReturnForm": "Biểu mẫu trả lại",
+  "ReturnNode": "Nút trả lại",
+  "ReturnPerson": "Người trả lại",
+  "ReturnDate": "Ngày trả lại"
+}

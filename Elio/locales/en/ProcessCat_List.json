@@ -1,0 +1,14 @@
+{
+  "new": "New",
+  "enterTitle": "Please fill title",
+  "Query": "Query",
+
+  "form_code": "Form Code",
+  "form_name": "Form Name",
+  "purchase_category": "Purchase Category",
+  "amount_limit": "Amount Limit",
+  "workflow_settings": "Workflow Settings",
+
+  "page": "Show ",
+  "perpage": "per page "
+}

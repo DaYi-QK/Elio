@@ -1,0 +1,57 @@
+{
+  "save": "Apply",
+  "bookingno": "BookingNo.",
+  "purpose": "Purpose of Visit",
+  "datetime": "Date & Time",
+  "meetpeople": "Contact Person",
+  "room": "Meeting Room",
+  "room.hintDays": "Available Days",
+  "room.hintHours": "Time Slots",
+  "company": "Company Name",
+  "name": "Applicant",
+  "phone": "Phone Number",
+  "email": "E-mail",
+  "otherpeople": "Additional Attendees",
+  "tooltext": "Add Attendee",
+
+  "name2": "Name",
+  "email2": "E-mail",
+  "email.invalid": "Email format is invalid",
+  "email.duplicated": "Email duplicated with main contact",
+  "email.duplicated2": "Duplicated email",
+
+
+
+  "welcome": "Hello, Mr./Ms.",
+  "address": "Address",
+  "phonecompany": "Phone",
+  "detail": "Details",
+  "date": "Booking Date",
+  "time": "Booking Time",
+  "status": "Status",
+  "txtsuccess": "Application submitted successfully",
+  "close": "Close",
+  "department": "Department",
+  "return": "Cancel",
+  "select": "Save",
+  "dow": {
+    "symbol": {
+      "1": "Mon",
+      "2": "Tue",
+      "3": "Wed",
+      "4": "Thu",
+      "5": "Fri",
+      "6": "Sat",
+      "7": "Sun"
+    }
+  },
+  "vehicletype": "Vehicle Type",
+  "vehiclecumber": "Vehicle Number",
+  "customername": "Customer Name",
+  "customerID": "Customer ID",
+  "note": "Note",
+  "IsTruck": "IsTruck",
+
+  "statusChange": "【Status Changed: Pending】"
+
+}

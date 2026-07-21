@@ -1,0 +1,25 @@
+{
+  "browse": "Browse",
+  "select_all": "Select all",
+  "cancel_all": "Cancel all",
+  "archive": "Archive",
+  "reorganize": "Reorganize",
+
+  "group_id": "Group ID",
+  "group_name": "Group Name",
+  "enabled": "Enabled",
+
+  "alert.fillgroupname": "Please enter group name",
+  "alert.underfined": "An unknown error occurred",
+  "alert.fail": "Transmission failed",
+  "checkall": "Check all",
+
+  "search": "Search",
+  "add": "Add",
+  "edit": "Edit",
+  "delete": "Delete",
+  "table": "Table Edit",
+  "review": "Review",
+  "upload": "Upload",
+  "download": "Download"
+}

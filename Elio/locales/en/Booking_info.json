@@ -1,0 +1,52 @@
+{
+  "bookingno": "Booking No.",
+  "status": "Status",
+  "detail": "Details",
+  "purpose": "Purpose",
+  "date": "Date",
+  "time": "Time",
+  "meetpeople": "Contact To",
+  "room": "Room",
+  "otherpeople": "Participants",
+  "txtsuccess": "Status Confirmed",
+  "company": "Company",
+  "address": "Address",
+  "phone": "Contact Phone",
+  "customer": "Customer",
+  "vehicleno": "Vehicle No.",
+
+
+
+  "booking": {
+    "status": {
+      "arrived": "Arrived",
+      "meet": "Finished",
+      "leave": "Leave"
+    }
+  },
+
+  "timein": "In ",
+  "timeout": "Out ",
+
+  "logout": "LogOut",
+
+  "upd-label": "Update customer vehicle number",
+  "plh-vehiclenumber": "Fill vehicle number",
+  "plh-otheruser": "Fill other user name",
+  "upd-button": "Update",
+
+  "user": "accompanying person",
+  "nouser": "No accompanying person",
+
+  "deleted": "Deleted accompanying person",
+  "added": "Added accompanying person",
+  "saved": "Saved accompanying person",
+
+  "btncancel": "Cancel",
+  "btnsave": "Save"
+
+
+
+
+
+}

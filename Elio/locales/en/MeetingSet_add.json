@@ -1,0 +1,17 @@
+{
+  "return": "Return",
+  "save": "New",
+  "enable": "Enabled",
+  "room": "Meeting Room Name",
+  "avaible": "Weekly",
+  "mon": "Mon",
+  "tue": "Tue",
+  "web": "Wed",
+  "thu": "Thu",
+  "fri": "Fri",
+  "sar": "Sat",
+  "sun": "Sun",
+  "time": "Open Hours",
+  "capacity": "Capacity",
+  "number": "Enter numbers only"
+}

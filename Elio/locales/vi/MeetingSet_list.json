@@ -1,0 +1,25 @@
+{
+  "delete": "Xóa",
+  "new": "Thêm mới",
+  "all": "Tất cả trạng thái",
+  "publish": "Bật",
+  "unpublish": "Tắt",
+  "keyword": "Tìm phòng họp",
+  "iswork": "Trạng thái",
+  "room": "Tên phòng họp",
+  "avaible": "Ngày",
+  "time": "Giờ mở",
+  "capacity": "Sức chứa",
+  "updateby": "Người sửa",
+  "updateat": "Thời gian sửa",
+  "page": "Hiển thị mỗi",
+  "perpage": "mục",
+
+  "alert_notallow": "Không có quyền!",
+  "alert_fail": "Cập nhật thất bại！Lý do：",
+  "alert_failconnect": "Lỗi kết nối đến server。",
+  "update_success": "Cập nhật thành công!",
+
+  "select_row": "Vui lòng chọn dữ liệu muốn xóa!",
+  "alert_sure": "Bạn có chắc muốn xóa dữ liệu này không？"
+}

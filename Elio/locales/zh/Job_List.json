@@ -1,0 +1,14 @@
+{
+  "enterTitle": "請輸入標題",
+  "Query": "查詢",
+
+  "job_id": "職務代號",
+  "job_category": "職務分類",
+  "job_name": "職務名稱",
+  "created_time": "建立時間",
+  "modified_by": "修改者",
+  "modified_time": "修改時間",
+
+  "page": "每頁顯示 ",
+  "perpage": "筆"
+}

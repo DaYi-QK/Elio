@@ -1,0 +1,51 @@
+{
+  "bookingno": "預約編號",
+  "status": "狀態 ",
+
+  "detail": "詳細資訊",
+  "purpose": "拜訪目的",
+  "date": "預約日期",
+  "time": "預約時間",
+  "meetpeople": "拜訪對象",
+  "room": "會議室",
+  "otherpeople": "同行人員",
+
+  "txtsuccess": "預約確認",
+
+  "company": "公司名稱",
+  "address": "地址",
+  "phone": "聯絡電話",
+  "customer": "客戶名稱",
+  "vehicleno": "車牌號碼",
+
+
+  "booking": {
+    "status": {
+      "arrived": "已到",
+      "meet": "會談結束",
+      "leave": "已離去"
+    }
+  },
+
+  "timein": "入 ",
+  "timeout": "出 ",
+
+  "logout": "登出",
+  
+  "upd-label": "填寫正確的車牌號",
+  "plh-vehiclenumber": "輸入車號",
+  "plh-otheruser": "輸入其他用戶名稱",
+  "upd-button": "申請",
+
+  "user": "同行人員",
+  "nouser": "無同行人員",
+
+  "deleted": "已刪除同行人員",
+  "added": "已添加同行人員",
+  "saved": "已保存同行人員",
+
+  "btncancel": "取消",
+  "btnsave": "保存"
+
+
+}

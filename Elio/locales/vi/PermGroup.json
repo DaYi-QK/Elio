@@ -1,0 +1,25 @@
+{
+  "browse": "Duyệt",
+  "select_all": "Chọn tất cả",
+  "cancel_all": "Hủy tất cả",
+  "archive": "Lưu trữ",
+  "reorganize": "Sắp xếp lại",
+  "group_id": "Mã nhóm",
+  "group_name": "Tên nhóm",
+  "enabled": "Bật",
+
+
+  "alert.fillgroupname": "Vui lòng nhập tên nhóm",
+  "alert.underfined": "Đã xảy ra lỗi không xác định",
+  "alert.fail": "Truyền thất bại",
+  "checkall": "Chọn tất cả",
+
+  "search": "Tìm kiếm",
+  "add": "Thêm",
+  "edit": "Sửa",
+  "delete": "Xóa",
+  "table": "Chỉnh sửa bảng",
+  "review": "Xem xét",
+  "upload": "Tải lên",
+  "download": "Tải xuống"
+}

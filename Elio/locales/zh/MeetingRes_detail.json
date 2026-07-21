@@ -1,0 +1,140 @@
+{
+  "return": "取消",
+  "save": "儲存",
+
+  "topic": "會議主題",
+  "cancel": "取消預約",
+  "done": "完成/已確認",
+  "sendmail": "傳送郵件",
+
+
+  "room": "會議室",
+  "room.hintDays": "可用日",
+  "room.hintHours": "時段",
+  "datetime": "日期與時間",
+
+  "people": "會議室",
+  "applicant": "內部人員",
+  "other": "外部人員",
+
+  "companyname": "公司名稱",
+  "contactto": "聯絡人",
+  "phone": "聯絡電話",
+
+  "participant": "同行人員",
+  "choosecus": "選擇客戶",
+  "IsLong": "固定每周排程",
+
+
+
+  "dow": {
+    "symbol": {
+      "1": "一",
+      "2": "二",
+      "3": "三",
+      "4": "四",
+      "5": "五",
+      "6": "六",
+      "7": "日"
+    }
+  },
+
+  "weekday": {
+    "monday": "星期一",
+    "tuesday": "星期二",
+    "wednesday": "星期三",
+    "thursday": "星期四",
+    "friday": "星期五",
+    "saturday": "星期六",
+    "sunday": "星期日"
+  },
+
+
+  "email": "電子郵件",
+  "customername": "客戶姓名",
+  "customerID": "護照",
+  "vehicletype": "車輛類型",
+  "vehiclecumber": "車牌號碼",
+  "IsTruck": "貨車",
+  "note": "筆記",
+
+
+
+  "processing": "正在處理，請稍候…",
+
+
+    "selecttime": "選擇時間",
+  "startdate": "開始日期",
+     "enddate": "截止日期",
+  "toida": "最大值",
+  "3thang": "三個月",
+
+
+  "room.conflict": "⚠️ 會議室 {{room}} 已有行程 {{start}}–{{end}}",
+  "room.invalid_day": "⚠️ 您所選的房間在顧客指定日期無法提供。",
+  "room.invalid_time": "預訂時間超出房間的營運時段。",
+  "room.available_slots": "💡 可用時段: ",
+
+
+  "alert_date": "請先選擇日期。",
+
+  "cusbooking": "已預約客戶名單",
+  "search": "輸入搜尋",
+
+
+  "mc-bookingid": "預約編號",
+  "mc-bookingsubject": "拜訪目的",
+  "mc-companyname": "公司名稱",
+  "mc-bookingdate": "預約日期",
+  "mc-bookingtime": "預約時間",
+  "mc-meetpeople": "拜訪對象",
+  "select": "選擇",
+
+
+  "date_col": "日期",
+  "time_col": "時間",
+  "location_col": "地點",
+  "status_col": "狀態",
+
+  "total_days": "總天數",
+  "delete": "取消",
+
+  "listdate_period": "時間段內的日期列表",
+  "time": "時間",
+  "date": "日期",
+  "close": "關閉",
+  "status_canceled": "已取消",
+  "review": "審核",
+
+  "status_0": "待審核",
+  "status_1": "審核通過",
+  "status_2": "取消",
+  "status_3": "審核未通過",
+
+  "del_header": "確定要取消嗎？",
+  "lbReason": "取消原因",
+  "confirm": "確定",
+
+  "alert_success": "取消預約成功!",
+
+
+  "rev_header": "會議室審核",
+  "lb_confirm": "請確認是否通過會議室預約申請？",
+  "lb_alert": "※ 審核後如需修改，需重新送審，請再次確認。",
+  "notapprove": "審核不通過",
+  "approve": "審核通過",
+
+  "null_date": "日期不能為空",
+  "null_employee": "內部人員不能為空",
+  "null_time": "時間不能為空"
+
+
+
+
+
+
+
+
+
+
+}

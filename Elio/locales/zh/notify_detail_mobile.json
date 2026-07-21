@@ -1,0 +1,23 @@
+{
+  "notify_content_title": "公告內容",
+
+  "notify": "公告資訊",
+
+  "viewcount": "觀看次數",
+  "datepublish": "發布日期",
+  "back": "返回",
+  "markread": "標記為已讀",
+  "alert.asread": "標記為已讀成功",
+  "asread": "已讀",
+
+  "notify_settings": "設定通知",
+  "notifications": "通知",
+  "nothavenotify": "沒有任何通知。",
+
+  "note": "將 QR 碼放入綠色框架內", 
+  "result": "掃描結果：", 
+  "openlink": "打開鏈接", 
+  "scanagain": "重新掃描"
+
+
+}

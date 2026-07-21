@@ -1,0 +1,21 @@
+{
+  "return": "Trả lại",
+  "viewcount": "Xem",
+  "datepublish": "Ngày xuất bản",
+  "enterTitle": "Điền từ khóa của bạn",
+  "viewer": "Người dùng",
+  "viewsum": "Tổng số lượt xem",
+  "lastview": "Lượt xem lần cuối",
+  "totaluser": "Tổng số người truy cập",
+  "totalview": "Tổng lượt xem",
+  "back": "Trở lại",
+
+  "notify_settings": "Thiết lập nhận thông báo",
+  "notifications": "Thông báo",
+  "nothavenotify": "Không có thông báo nào.",
+
+  "note": "Đưa mã QR vào khung xanh", 
+  "result": "Kết quả quét:", 
+  "openlink": "Mở link", 
+  "scanagain": "Quét lại"
+}

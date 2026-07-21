@@ -1,0 +1,21 @@
+{
+  "f-w-apr": "Forms awaiting approval",
+  "Nature": "Nature",
+  "OrderType": "Order Type",
+  "OrderNumber": "Order Number",
+  "ApprovalStage": "Approval Stage",
+  "Applicant": "Applicant",
+  "Subject": "Subject",
+  "ApprovalAgent": "Approval Agent",
+  "FormDate": "Form Date",
+  "page": "Show ",
+  "perpage": "per page ",
+
+  "ReturnForm": "Return Form",
+
+  "ReturnNode": "Return Node",
+  "ReturnPerson": "Return Person",
+  "ReturnDate": "Return Date"
+
+
+}

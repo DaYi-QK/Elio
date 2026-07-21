@@ -1,0 +1,14 @@
+{
+  "enterTitle": "Vui lòng điền tiêu đề",
+  "Query": "Truy vấn",
+  "employee_id": "Mã nhân viên",
+  "employee_name": "Tên nhân viên",
+  "department_name": "Tên bộ phận",
+  "job_title": "Chức vụ",
+  "gender": "Giới tính",
+  "created_time": "Thời gian tạo",
+  "modified_by": "Được sửa đổi bởi",
+  "modified_time": "Thời gian sửa đổi",
+  "page": "Hiển thị ",
+  "perpage": "mỗi trang "
+}

@@ -1,0 +1,23 @@
+{
+  "filldata": "Vui lòng điền thông tin",
+  "empcode": "Mã nhân viên",
+  "birthday": "Ngày sinh",
+  "ex": "Ví dụ",
+  "pass": "Mật khẩu",
+  "cfmpass": "Nhập lại mật khẩu",
+  "matchpass": "Trùng khớp",
+  "mismatch": "Không khớp",
+  "save": "Lưu",
+  "return": "Quay lại",
+
+
+  "restitle": "Liên kết tài khoản zalo",
+
+  "alert_empno_empty": "Mã nhân viên trống, vui lòng nhập mã nhân viên!",
+  "alert_birth_empty": "Ngày sinh trống, vui lòng nhập ngày sinh!",
+  "alert_pwd_empty": "Mật khẩu trống, vui lòng nhập mật khẩu!",
+  "alert_pwd2_empty": "Xác nhận mật khẩu trống, vui lòng xác nhận mật khẩu!",
+  "alert_pwd_mismatch": "Mật khẩu không khớp, vui lòng nhập lại!",
+  "alert_register_success": "Đăng ký thành công, vui lòng đăng nhập bằng tài khoản!"
+
+}

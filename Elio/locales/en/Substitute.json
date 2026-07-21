@@ -1,0 +1,17 @@
+{
+  "browse": "Browse",
+  "archive": "Archive",
+  "delete": "Delete",
+  "reorganize": "Reorganize",
+
+  "employee": "Employee",
+  "agent": "Agent",
+  "start_date": "Start Date",
+  "end_date": "End Date",
+  "form": "Form",
+  "notes": "Notes",
+  "cancel_delegation": "Cancel Delegation",
+
+  "checkbox": "Unregister agent"
+
+}

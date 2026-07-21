@@ -1,0 +1,41 @@
+{
+    "delete": "Delete",
+
+    "group": "Group",
+    "filename": "File name",
+    "type": "Type",
+    "date": "Date",
+    "user": "Account",
+    "status": "Status",
+    "version": "Version",
+
+    "uploadby": "Upload by",
+
+
+    "page": "Show per",
+    "perpage": "page",
+
+    "recordversion": "Version record",
+    "datetime": "Date & Time",
+    "close": "Close",
+
+    "recordstatus": {
+        "Pending": "Pending",
+        "Review": "Review",
+        "Approved": "Approved",
+        "Rejected": "Rejected",
+        "Download": "Download",
+        "View": "View",
+        "Delete": "Delete",
+        "Getback": "Getback"
+    },
+
+    "all": "All",
+    "menu_74": "Operation Manual",
+    "menu_75": "Customer infomation",
+    "menu_76": "F1 File",
+
+    
+    "alert_notallow": "You dont have permissions to download this file!"
+
+}

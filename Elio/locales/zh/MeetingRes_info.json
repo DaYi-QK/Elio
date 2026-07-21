@@ -1,0 +1,14 @@
+{
+  "topic": "會議主題",
+  "room": "會議室",
+  "datetime": "日期與時間",
+
+  "people": "會議室",
+  "applicant": "內部人員",
+  "other": "外部人員",
+
+  "companyname": "公司名稱",
+  "contactto": "聯絡人",
+  "phone": "聯絡電話"
+
+}

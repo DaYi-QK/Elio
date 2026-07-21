@@ -1,0 +1,18 @@
+{
+  "export": "Xuất file",
+  "delete": "Xóa",
+  "enterTitle": "Điền từ khóa của bạn",
+
+  "th-Sort": "Sắp xếp",
+  "th-companyname": "Công ty",
+  "th-drivername": "Tên tài xế",
+  "th-driverID": "ID/CCCD",
+  "th-driverPhone": "Điện thoại",
+  "th-driverEmail": "Email",
+
+  "page": "Hiển thị mỗi ",
+  "perpage": "trang",
+
+  "alert_notallow": "Không có quyền！"
+
+}

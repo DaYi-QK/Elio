@@ -1,0 +1,13 @@
+{
+  "enterTitle": "Please enter a title",
+  "Query": "Query",
+
+  "department_id": "Department ID",
+  "department_name": "Department Name",
+  "created_time": "Created Time",
+  "modified_by": "Modified By",
+  "modified_time": "Modified Time",
+
+  "page": "Show ",
+  "perpage": "per page "
+}

@@ -1,0 +1,2 @@
+2026-01-19 09:20:27 - Column 'Base.ApplicantName' is invalid in the select list because it is not contained in either an aggregate function or the GROUP BY clause.
+2026-01-19 09:20:36 - Column 'Base.ApplicantName' is invalid in the select list because it is not contained in either an aggregate function or the GROUP BY clause.

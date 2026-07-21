@@ -1,0 +1,27 @@
+{
+  "return": "Trở về",
+  "save": "Cập nhật",
+  "enable": "Bật",
+  "room": "Tên phòng họp",
+  "avaible": "Ngày",
+  "mon": "T2",
+  "tue": "T3",
+  "web": "T4",
+  "thu": "T5",
+  "fri": "T6",
+  "sar": "T7",
+  "sun": "CN",
+  "time": "Giờ mở",
+  "capacity": "Sức chứa",
+  "number": "Chỉ nhập số",
+
+  "control_time": "Thời gian kết thúc phải muộn hơn thời gian bắt đầu ít nhất",
+  "minute": " phút.",
+  "error_time": "Định dạng thời gian không chính xác",
+  "valid_time": "Thời gian phải nằm trong khoảng thời gian cho phép.",
+
+  "alert_timeend": "Thời gian kết thúc phải muộn hơn thời gian bắt đầu ít nhất",
+  "alert_chooseroom": "Vui lòng nhập tên phòng họp",
+  "alert_exits": "Tên phòng họp đã tồn tại"
+
+}

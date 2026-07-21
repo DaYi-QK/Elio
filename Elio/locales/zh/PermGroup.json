@@ -1,0 +1,30 @@
+{
+  "browse": "瀏覽",
+  "select_all": "全選",
+  "cancel_all": "全取消",
+  "archive": "存檔",
+  "reorganize": "重整",
+
+  "group_id": "群組ID",
+  "group_name": "群組名稱",
+  "enabled": "啟用",
+
+
+  "alert.fillgroupname": "請輸入群組名稱",
+  "alert.underfined": "發生未知錯誤",
+  "alert.fail": "傳輸失敗",
+  "checkall": "全選",
+
+  "search": "搜尋",
+  "add": "新增",
+  "edit": "編輯",
+  "delete": "刪除",
+  "table": "表格修改",
+  "review": "審核",
+  "upload": "上傳",
+  "download": "下載"
+
+
+
+
+}

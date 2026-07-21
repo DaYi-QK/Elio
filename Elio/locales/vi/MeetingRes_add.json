@@ -1,0 +1,60 @@
+{
+  "save": "Đăng ký",
+  "topic": "Chủ đề họp",
+  "room": "Phòng họp",
+  "room.hintDays": "Ngày khả dụng",
+  "room.hintHours": "Khung giờ",
+  "datetime": "Ngày & Giờ",
+  "people": "Người tham gia",
+  "applicant": "Người đặt lịch",
+  "other": "Người đi cùng",
+
+  "choosecus": "Chọn khách hàng",
+  "companyname": "Tên công ty",
+  "customername": "Khách hàng",
+  "customerID": "CCCD/Hộ chiếu",
+  "contactto": "Người liên hệ",
+  "vehicletype": "Loại xe",
+  "vehiclecumber": "Biển số xe",
+  "IsTruck": "Xe tải",
+  "phone": "Điện thoại",
+  "note": "Ghi chú",
+
+  "success": "Tạo lịch thành công",
+  "close": "Đóng",
+  "dow": {
+    "symbol": {
+      "1": "T2",
+      "2": "T3",
+      "3": "T4",
+      "4": "T5",
+      "5": "T6",
+      "6": "T7",
+      "7": "CN"
+    }
+  },
+
+  "IsLong": "Đặt lịch dài hạn",
+
+  "selecttime": "Chọn khoảng thời gian",
+  "startdate": "Từ ngày",
+  "enddate": "Đến ngày",
+  "toida": "Tối đa",
+  "3thang": "3 tháng",
+
+  "cusbooking": "Danh sách khách hàng đặt lịch",
+  "search": "Nhập để tìm kiếm",
+
+
+  "mc-bookingid": "Mã booking",
+  "mc-bookingsubject": "Mục đích",
+  "mc-companyname": "Công ty",
+  "mc-bookingdate": "Ngày",
+  "mc-bookingtime": "Giờ",
+  "mc-meetpeople": "Người gặp",
+  "select": "Chọn",
+
+  "room.conflict": "⚠️ Phòng {{room}} đã có lịch {{start}}–{{end}}"
+
+
+}

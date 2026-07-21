@@ -1,0 +1,18 @@
+{
+  "title": "登記",
+  "userid": "帳號",
+  "password": "密碼",
+  "cfmpassword": "確認密碼",
+  "register_with_zalo": "使用 Zalo 註冊",
+
+
+  "validatecode": "驗證碼",
+  "multilanguge": "選擇語言",
+  "register": "註冊",
+  "enterAccount": "請輸入帳號",
+  "enterPassword": "請輸入密碼",
+  "cfmPassword": "確認您的密碼",
+
+  "entervalidcode": "請輸入驗證碼"
+
+}

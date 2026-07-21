@@ -1,0 +1,41 @@
+{
+  "revise": "Revise",
+  "archive": "Archive",
+  "browse": "Browse",
+  "reorganize": "Reorganize",
+
+  "employee_number": "Employee number",
+  "employee_name": "Employee name",
+  "department": "Department",
+  "full_engname": "Full English name",
+  "user_id": "User ID",
+  "password": "Password",
+  "position": "Position",
+  "direct_supervisor": "Direct supervisor",
+  "id_number": "ID number",
+  "dateofbirth": "Date of birth",
+  "age": "Age",
+  "gender": "Gender",
+  "marital_status": "Marital Status",
+  "contact_phone": "Contact Phone",
+  "mobile": "Mobile",
+  "notes": "Notes",
+  "household_address": "Household Address",
+  "contact_address": "Contact Address",
+  "email": "E-Mail",
+  "employment_status": "Employment Status",
+  "start_date": "Start Date",
+  "end_date": "End Date"
+
+
+
+
+
+
+
+
+
+
+
+
+}

@@ -1,0 +1,27 @@
+{
+  "managenotify": "公告發布設定",
+  "all": "全部狀態",
+  "publish": "啟用",
+  "unpublish": "停用",
+  "search": "搜尋...",
+  "delete": "刪除",
+  "addnew": "新增公告",
+
+  "iswork": "啟用狀態",
+  "department": "分類",
+  "titlenotify": "公告名稱",
+  "status": "審核狀態",
+  "publishdate": "發布日期",
+  "createdate": "建立日期",
+
+  "showperpage": "每頁顯示",
+
+  "select_item": "請先選擇要刪除的項目!",
+  "delete_item": "確定要刪除選擇的項目嗎?",
+
+  "alert_notallow": "無權限！",
+  "update_success": "更新成功！"
+
+
+
+}

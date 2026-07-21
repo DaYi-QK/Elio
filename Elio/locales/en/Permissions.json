@@ -1,0 +1,33 @@
+{
+  "browse": "Browse",
+  "select_all": "Select all",
+  "cancel_all": "Cancel all",
+  "archive": "Archive",
+  "reorganize": "Reorganize",
+
+  "account": "Account",
+  "name": "Name",
+  "group": "Group",
+
+  "pass": "Password",
+  "confirmpass": "Confirm Password",
+
+  "checkall": "Check all",
+
+
+  "search": "Search",
+  "add": "Add",
+  "edit": "Edit",
+  "delete": "Delete",
+  "table": "Table Modification",
+  "review": "Review",
+  "upload": "Upload",
+  "download": "Download",
+
+  "alert.nullaccount": "Please enter account",
+  "alert.warning": "Please enter password and confirm password",
+  "alert.notmatch": "Password and confirm password do not match",
+  "alert.nodefinited": "An unknown error occurred"
+
+
+}

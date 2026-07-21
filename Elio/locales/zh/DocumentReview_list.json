@@ -1,0 +1,54 @@
+{
+    "search":"搜尋",
+
+    "all":"全部",
+    "pending": "待核",
+    "approved": "已審核",
+    "rejected": "退回",
+
+    "delete": "刪除",
+    "upload": "文件上傳",
+
+    "group": "文件上傳",
+    "filename": "檔案名稱",
+    "type": "排序",
+    "modified_time": "上傳日期",
+    "modified_by": "上傳人員",
+    "state": "狀態",
+
+    "page": "每頁顯示",
+    "perpage": "筆",
+
+    "status":{
+        "pending": "待核",
+        "approved": "已審核",
+        "return": "退回"
+    },
+
+    "getback": "抽單",
+    "confirm_getback": "您確定要撤回此申請嗎？",
+    "alert_success": "抽單成功",
+    "alert_fail": "失敗",
+
+
+    "menu_74": "操作手冊",
+    "menu_75": "客戶資料",
+    "menu_76": "F1文件",
+
+    "reviewer": "審核人員",
+    "newstatus": "狀態",
+    "content": "內容",
+
+    "close": "關閉",
+
+    "alert.notallow": "無權限",
+    "alert.deleteselect": "請先選擇要刪除的項目",
+    "alert.confirmdelete": "確定要刪除選擇的項目嗎？",
+
+    "was_approve": "此文件已被批准，無法撤回."
+
+
+
+
+
+}

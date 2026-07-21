@@ -1,0 +1,12 @@
+{
+  "browse": "Duyệt",
+  "reorganize": "Sắp xếp lại",
+  "department_code": "Mã bộ phận",
+  "department_name": "Tên bộ phận",
+  "department_fullname": "Tên đầy đủ bộ phận",
+  "english_name": "Tên tiếng Anh",
+  "remark": "Ghi chú",
+  "department_level": "Cấp độ bộ phận",
+  "up_level": "Mã bộ phận cấp cao hơn",
+  "void": "Hủy bỏ"
+}

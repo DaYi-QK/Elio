@@ -1,0 +1,32 @@
+{
+    "group": "分類名稱",
+    "filename": "檔案名稱",
+    "createby": "上傳人員",
+    "status": "狀態",
+
+
+    "pending": "待審核",
+    "approve": "已審核",
+    "reject": "退回",
+
+
+    "cancel": "取消",
+    "save": "送出",
+
+    "filenametxt": "檔案名稱",
+    "allowuser": "瀏覽對象",
+    "content": "內容",
+
+    "comment": "備註",
+
+    "department": "部門",
+
+    "return": "取消",
+    "select": "儲存",
+
+    "updatebigversion": "更新大版號",
+    "menu_74": "操作手冊",
+    "menu_75": "客戶資料",
+    "menu_76": "F1文件"
+
+}

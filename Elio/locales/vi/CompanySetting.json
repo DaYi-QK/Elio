@@ -1,0 +1,13 @@
+{
+  "icon_edit": "Chỉnh sửa",
+  "icon_save": "Lưu",
+  "update_title": "THÔNG TIN CÔNG TY",
+  "company_name": "Tên Công Ty",
+  "phone_number": "Số Điện Thoại",
+  "address": "Địa chỉ",
+  "linkggmaps": "Dùng địa chỉ gg maps để dán vào đây",
+  "link_address": "Link Maps Địa Chỉ (nếu có)",
+  "logo_image": "Logo / Ảnh đại diện (467x171)",
+  "select_image": "Chọn ảnh",
+  "size_image": "Dung lượng < 2MB (JPG, PNG)"
+}

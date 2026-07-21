@@ -1,0 +1,18 @@
+{
+  "new": "Mới",
+  "enterTitle": "Vui lòng nhập tiêu đề",
+  "document_number": "Số tài liệu",
+  "subject": "Chủ đề",
+  "importance": "Tầm quan trọng",
+  "created_date": "Ngày tạo",
+  "modified_by": "Được sửa đổi bởi",
+  "modified_date": "Ngày sửa đổi",
+  "status": "Trạng thái",
+  "please_select": "Vui lòng chọn",
+  "low": "Thấp",
+  "normal": "Bình thường",
+  "high": "Cao",
+  "page": "Hiển thị ",
+  "perpage": "mỗi trang ",
+  "all": "Tất cả"
+}
