@@ -1,0 +1,12 @@
+{
+  "enterTitle": "Vui lòng nhập tiêu đề",
+  "Query": "Truy vấn",
+  "job_id": "Mã việc",
+  "job_category": "Danh mục việc",
+  "job_name": "Tên việc",
+  "created_time": "Thời gian tạo",
+  "modified_by": "Được sửa đổi bởi",
+  "modified_time": "Thời gian sửa đổi",
+  "page": "Hiển thị ",
+  "perpage": "mỗi trang "
+}

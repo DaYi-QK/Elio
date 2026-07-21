@@ -1,0 +1,14 @@
+{
+  "new": "新增",
+  "enterTitle": "請輸入標題",
+  "Query": "查詢",
+
+  "form_code": "表單代號",
+  "form_name": "表單名稱",
+  "purchase_category": "採購類別",
+  "amount_limit": "金額限制",
+  "workflow_settings": "流程設定",
+
+  "page": "每頁顯示 ",
+  "perpage": "筆 "
+}

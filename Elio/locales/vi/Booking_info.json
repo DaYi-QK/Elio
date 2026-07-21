@@ -1,0 +1,49 @@
+{
+  "bookingno": "Mã đặt lịch",
+  "status": "Trạng thái",
+  "detail": "Chi tiết",
+  "purpose": "Mục đích",
+  "date": "Ngày đặt lịch",
+  "time": "Thời gian",
+  "meetpeople": "Người gặp",
+  "room": "Phòng họp",
+  "otherpeople": "Người đi cùng",
+  "txtsuccess": "Cập nhật thành công",
+  "company": "Tên công ty",
+  "address": "Địa chỉ",
+  "phone": "Điện thoại",
+  "customer": "Khách hàng",
+  "vehicleno": "Biển số xe",
+
+
+  "booking": {
+    "status": {
+      "arrived": "Đã đến",
+      "meet": "Đã gặp",
+      "leave": "Đã rời đi"
+    }
+  },
+
+  "timein": "Vào ",
+  "timeout": "Ra ",
+
+  "logout": "Thoát",
+
+  "upd-label": "Cập nhật biển số xe",
+  "plh-vehiclenumber": "Điền biển số xe",
+  "plh-otheruser": "Điền tên người khác",
+  "upd-button": "Cập nhật",
+
+  "user": "người đi cùng",
+  "nouser": "Không có người đi cùng",
+
+  "deleted": "Đã xóa người đi cùng",
+  "added": "Đã thêm người đi cùng",
+  "saved": "Đã lưu người đi cùng",
+
+
+  "btncancel": "Hủy",
+  "btnsave": "Lưu"
+
+
+}

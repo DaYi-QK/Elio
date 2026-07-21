@@ -1,0 +1,14 @@
+{
+  "enterTitle": "Please enter a title",
+  "Query": "Query",
+
+  "job_id": "Job ID",
+  "job_category": "Job Category",
+  "job_name": "Job Name",
+  "created_time": "Created Time",
+  "modified_by": "Modified By",
+  "modified_time": "Modified Time",
+
+  "page": "Show ",
+  "perpage": "per page "
+}

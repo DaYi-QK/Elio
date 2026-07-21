@@ -1,0 +1,18 @@
+{
+  "enterEmpCode": "Please enter Employee code",
+  "enterAgentCode": "Please enter your Agent code",
+  "enterTitle": "Please enter a title",
+  "Query": "Query",
+
+  "employee_name": "Employee Name",
+  "date_range": "Date Range",
+  "form": "Form",
+  "agent": "Agent",
+  "notes": "Notes",
+  "created_time": "Created Time",
+  "modified_by": "Modified By",
+  "modified_time": "Modified Time",
+
+  "page": "Show ",
+  "perpage": "per page "
+}

@@ -1,0 +1,39 @@
+{
+  "aa": "Registered",
+  "bb": "Entered",
+  "cc": "Received",
+  "dd": "Leave",
+
+  "detail": "Details",
+
+  "deliveryno": "Delivery No.",
+  "companyName": "Company name",
+  "driverName": "Driver name",
+  "driverID": "ID/Passport",
+  "driverPhone": "Phone",
+  "date": "Date",
+  "otherPerson": "Other person",
+  "vehicleNumber": "Vehicle number",
+  "goods": "Goods type",
+  "receipt_image": "Confirm image",
+
+  "status": "Status",
+
+  "previewimg": "Preview image",
+  "opencamera": "Open camera",
+  "imagenull": "Not have image",
+  "saveimg": "Save",
+  "imgalert": "Please take a photo",
+
+
+  "txtsuccess": "Status Confirmed",
+
+  "timein": "In ",
+  "timereceived": "Received ",
+  "timeout": "Out ",
+  "btnSubmit": "Save",
+
+
+  "logout": "Exit"
+
+}

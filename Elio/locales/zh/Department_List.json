@@ -1,0 +1,13 @@
+{
+  "enterTitle": "請輸入標題",
+  "Query": "查詢",
+
+  "department_id": "部門代號",
+  "department_name": "部門名稱",
+  "created_time": "建立時間",
+  "modified_by": "修改者",
+  "modified_time": "修改時間",
+
+  "page": "每頁顯示 ",
+  "perpage": "筆"
+}

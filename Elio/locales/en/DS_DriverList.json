@@ -1,0 +1,18 @@
+{
+  "export": "Export file",
+  "delete": "Delete",
+  "enterTitle": "Type your keyword",
+
+  "th-Sort": "Sort",
+  "th-companyname": "Company Name",
+  "th-drivername": "Driver Name",
+  "th-driverID": "ID/PassPort",
+  "th-driverPhone": "Phone",
+  "th-driverEmail": "Email",
+
+  "page": "Show ",
+  "perpage": "pages",
+
+  "alert_notallow": "Don't have permission！"
+
+}

@@ -1,0 +1,13 @@
+{
+  "icon_edit": "Edit",
+  "icon_save": "Save",
+  "update_title": "COMPANY INFORMATION",
+  "company_name": "Company name",
+  "phone_number": "Phone",
+  "address": "Address",
+  "linkggmaps": "Paste your address company link here",
+  "link_address": "Link address (nếu có)",
+  "logo_image": "Logo / Avatar (467x171)",
+  "select_image": "Select image",
+  "size_image": "Size < 2MB (JPG, PNG)"
+}

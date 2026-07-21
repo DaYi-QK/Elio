@@ -1,0 +1,32 @@
+{
+  "loginzalo": "Đăng nhập Zalo",
+
+  "save": "Lưu",
+  "reject": "Hủy đặt lịch",
+  "confirm": "Hoàn tất/Xác nhận",
+  "deliveryno": "Mã giao hàng",
+  "subject": "Mục đích",
+
+  "company": "Tên công ty",
+  "drivername": "Tên khách hàng",
+  "driverID": "CCCD/Hộ chiếu",
+  "phone": "Số điện thoại (Khách hàng)",
+  "email": "E-mail (Không bắt buộc)",
+  "vehiclecumber": "Biển số xe",
+  "goods": "Hàng giao",
+  "otherperson": "Người đi cùng (nhập số người)",
+  
+  "IDhint": "※Cung cấp số giấy tờ tùy thân (số chứng minh nhân dân/số hộ chiếu) cần điền khi ra vào trong ngày.",
+
+
+  "email.invalid": "Email sai định dạng!",
+  "email.duplicated": "Email bị trùng!",
+
+  
+  "showQR": "Show mã QR này cho bảo vệ",
+  "warningtext": "※ Bạn cần phải chụp màn hình hoặc tải mã QR này xuống vì sau khi đóng lại sẽ bị mất đi",
+  "btnDownload": "Tải xuống",
+  "labeldownload": "Nhấn giữ mã QR để tải",
+
+  "close": "Đóng"
+}

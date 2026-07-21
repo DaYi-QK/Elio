@@ -1,0 +1,26 @@
+{
+    "typename":"Group",
+    "cancel": "Cancel",
+    "upload": "Submit",
+    "file": "Upload file",
+    "choosefile": "Choose file",
+    "nofile": "No file choosen",
+    "allowfile": "File type",
+    "preview": "Preview",
+    "nodata": "No file uploaded",
+
+    "filecode": "File Code",
+    "filename": "File Name",
+    "download": " Download",
+    "alert.notallow": "You dont have permissions to download this file!",
+    "loading": "Loading...<i class='fas fa-spinner fa-spin'></i>",
+
+
+    "confirmupload": "Confirm Continue Update",
+    "askconfirm": "Are you still editing this document?",
+    "btncontinue": "Continue",
+    "stop": "Stop"
+
+
+
+}

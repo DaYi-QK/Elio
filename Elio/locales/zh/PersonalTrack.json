@@ -1,0 +1,16 @@
+{
+  "title": "個人簽核追蹤",
+  "entertitle": "請輸入標題",
+
+  "Query": "查詢",
+
+  "Nature": "性質",
+  "OrderType": "單別",
+  "OrderNumber": "單號",
+  "ApprovalStage": "簽核階段",
+  "Subject": "主旨",
+  "ApprovalAgent": "簽核代理人",
+  "FormDate": "填表日期",
+  "page": "每頁顯示 ",
+  "perpage": "筆 "
+}

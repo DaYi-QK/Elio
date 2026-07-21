@@ -1,0 +1,62 @@
+{
+  "save": "申請",
+
+  "topic": "會議主題",
+  "room": "會議室",
+  "room.hintDays": "可用日",
+  "room.hintHours": "時段",
+  "datetime": "日期與時間",
+  "people": "會議室",
+  "applicant": "內部人員",
+  "other": "外部人員",
+
+  "choosecus": "選擇客戶",
+  "companyname": "公司名稱",
+  "customername": "客戶名稱",
+  "customerID": "身分證/護照號碼",
+  "contactto": "聯絡人",
+  "vehicletype": "車輛類型",
+  "vehiclecumber": "車牌號碼",
+  "IsTruck": "卡車",
+  "phone": "聯絡電話",
+  "note": "其他",
+
+
+  "success": "預約建立成功",
+  "close": "關閉",
+  "dow": {
+    "symbol": {
+      "1": "一",
+      "2": "二",
+      "3": "三",
+      "4": "四",
+      "5": "五",
+      "6": "六",
+      "7": "日"
+    }
+  },
+
+  "IsLong": "預約長期服務",
+
+
+  "selecttime": "選擇一個時間段",
+  "startdate": "開始日期",
+  "enddate": "來日",
+  "toida": "最大限度",
+  "3thang": "3個月",
+
+  "cusbooking": "已預約客戶名單",
+  "search": "輸入搜尋",
+
+
+  "mc-bookingid": "預約編號",
+  "mc-bookingsubject": "拜訪目的",
+  "mc-companyname": "公司名稱",
+  "mc-bookingdate": "預約日期",
+  "mc-bookingtime": "預約時間",
+  "mc-meetpeople": "拜訪對象",
+  "select": "選擇",
+
+  "room.conflict": "⚠️ 會議室 {{room}} 已有行程 {{start}}–{{end}}"
+
+}

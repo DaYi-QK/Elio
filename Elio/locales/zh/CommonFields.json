@@ -1,0 +1,30 @@
+{
+  "save": "存檔",
+  "reorganize": "重整",
+  "sfs": "共用欄位設定",
+
+
+  "serial_no": "序號",
+  "actions": "操作",
+  "custom_field_label": "自訂欄位標題",
+  "custom_field_name": "自訂欄位名稱",
+  "mapped_table_name": "對應資料表名稱",
+  "display_order": "顯示順序",
+  "enabled": "是否啟用",
+  "required": "是否必填",
+  "control_type": "控制項類型",
+  "data_type": "資料類型",
+  "field_length": "欄位長度",
+  "decimal_places": "小數位數",
+  "default_value": "預設值",
+  "validation_rule": "驗證規則",
+  "validation_message": "驗證規則提示訊息",
+  "custom_field_options": "自訂欄位選項",
+  "notes": "備註",
+  "header_or_detail": "單頭/單身",
+  "formula": "公式",
+
+
+  "cfs": "運算公式設定"
+
+}

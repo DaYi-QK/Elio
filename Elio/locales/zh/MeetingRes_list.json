@@ -1,0 +1,38 @@
+{
+  "export": "匯出文件",
+
+  "delete": "刪除",
+  "new": "新增預約",
+
+  "status": "狀態",
+  "done": "已確認",
+  "pending": "待確認",
+  "cancel": "已取消",
+
+  "keyword": "搜尋會議",
+
+  "th.room": "會議室",
+  "th.topic": "會議主題",
+  "th.companyname": "公司名稱",
+  "th.datetime": "日期與時間",
+  "th.applicant": "申請人",
+  "th.headcount": "人數",
+  "th.status": "狀態",
+
+  "page": "每頁顯示",
+  "perpage": "筆",
+
+  "booking": {
+    "status": {
+      "pending": "待確認",
+      "approved": "已確認",
+      "cancel": "已取消",  
+      "notapprove": "審核未通過",
+      "reservation_pending": "筆未審"
+    }
+  },
+
+  "alert.notallow": "無權限"
+
+
+}

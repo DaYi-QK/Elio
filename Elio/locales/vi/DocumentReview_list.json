@@ -1,0 +1,51 @@
+{
+  "search": "Điền để tìm kiếm",
+  "all": "Tất cả",
+  "pending": "Chờ xử lý",
+  "approved": "Đã phê duyệt",
+  "rejected": "Đã từ chối",
+  "delete": "Xóa",
+  "upload": "Tải lên tệp",
+  "group": "Nhóm",
+  "filename": "Tên tệp",
+  "type": "Loại",
+  "modified_time": "Sửa đổi lúc",
+  "modified_by": "Sửa đổi bởi",
+  "state": "Trạng thái",
+  "page": "Hiển thị mỗi",
+  "perpage": "trang",
+
+  "status":{
+        "pending": "Chờ xử lý",
+        "approved": "Đã phê duyệt",
+        "return": "Trả lại"
+    },
+
+    "getback": "Rút lại",
+    "confirm_getback": "Bạn có chắc chắn muốn rút lại tập tin này?",
+    "alert_success": "Rút tập tin thành công",
+    "alert_fail": "Thất bại",
+
+
+
+
+
+    "menu_74": "Hướng dẫn vận hành",
+    "menu_75": "Thông tin khách hàng",
+    "menu_76": "Tệp F1",
+
+    "reviewer": "Người phê duyệt",
+    "newstatus": "Trạng thái",
+    "content": "Nội dung",
+
+    "close": "Đóng",
+
+    "alert.notallow": "Không có quyền",
+    "alert.deleteselect": "Vui lòng chọn mục cần xóa trước",
+    "alert.confirmdelete": "Bạn có chắc chắn muốn xóa các mục đã chọn không?",
+
+    "was_approve": "Tệp này đã được phê duyệt và không thể được trả lại."
+
+
+
+}

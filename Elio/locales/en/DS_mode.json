@@ -1,0 +1,31 @@
+{
+  "loginzalo": "Login Zalo",
+
+  "save": "Save",
+  "reject": "Reject",
+  "confirm": "Confirm",
+  "deliveryno": "Delivery No.",
+  "subject": "Subject",
+
+  "company": "Company name",
+  "drivername": "Customer name",
+  "driverID": "ID/Passport",
+  "phone": "Phone number (Customer)",
+  "email": "E-mail (Not required)",
+  "vehiclecumber": "Vehicle number",
+  "goods": "Goods type",
+  "otherperson": "Other person (type number)",
+  
+  "IDhint": "※Provide the ID number (ID card/passport number) to be filled in upon entry and exit on the day.",
+
+
+  "email.invalid": "Invalid email!",
+  "email.duplicated": "Duplicate email!",
+
+  
+  "showQR": "Show this QR code for security",
+  "warningtext": "※ You need to screen shot or download this QR code, it will be disappear when close",
+  "btnDownload": "Download",
+  "labeldownload": "Press & hold QRcode to download",
+  "close": "Close"
+}

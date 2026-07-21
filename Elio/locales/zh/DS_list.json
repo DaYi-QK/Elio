@@ -1,0 +1,66 @@
+{
+  "export": "匯出檔案",
+  "delete": "刪除",
+  "enterTitle": "請輸入關鍵字",
+
+  "status": "狀態",
+  "pending": "待處理",
+  "arrived": "已到達",
+  "received": "已收貨",
+  "leave": "已離開",
+
+  "th-Sort": "排序",
+  "th-DeliveryNo": "配送編號",
+  "th-date": "日期",
+  "th-companyname": "公司名稱",
+  "th-goods": "貨物類型",
+  "th-Headcount": "同行人數",
+  "th-Status": "狀態",
+  "th-security": "保衛",
+  "th-InOut": "入/出",
+  "th-Scanner": "掃描人員",
+  "th-userreceived": "收貨人員",
+
+
+  "th-timein": "進入",
+  "th-ImageIn": "圖片",
+  "th-timereceived": "交貨時間",
+  "th-ReceiptImage": "收貨照片",
+  "th-timeout": "離開",
+
+  "delivery": {
+    "status": {
+      "pending": "待處理",
+      "in": "已到達",
+      "received": "已收貨",
+      "out": "已離開"
+    }
+  },
+
+  "page": "每頁顯示 ",
+  "perpage": " 筆",
+
+  "modalDeliveryId": "配送編號",
+  "modalCompany": "公司名稱",
+  "modalDriverName": "司機姓名",
+  "modalDriverPhone": "電話",
+  "modalDriverID": "身分證/居留證",
+  "modalStatus": "狀態",
+  "modalOtherPerson": "同行人員",
+  "modalVehicleNumber": "車牌號碼",
+  "modalGoods": "貨物類型",
+  "closebtn": "關閉",
+  "deliveryStatus": {
+    "0": "待處理",
+    "1": "已到達",
+    "2": "已收貨",
+    "3": "已離開"
+  },
+  "modalReceiptImage": "收貨",
+  "modalOtherImage": "進入門口",
+  "imagenull": "無資料",
+
+  "alert_notallow": "無權限！",
+  "alert_waiting": "正在匯出 Excel 檔案，請稍候直至下載完成！"
+
+}

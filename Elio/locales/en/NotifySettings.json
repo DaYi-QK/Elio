@@ -1,0 +1,27 @@
+{
+  "managenotify": "Manage notify",
+  "all": "All",
+  "publish": "Enable",
+  "unpublish": "Disable",
+  "search": "Type to search",
+  "delete": "Delete",
+  "addnew": "Add new",
+
+  "iswork": "IsWork",
+  "department": "Department",
+  "titlenotify": "Title",
+  "status": "Status",
+  "publishdate": "Publish Date",
+  "createdate": "Create Date",
+
+  "showperpage": "Show per page",
+
+  "select_item": "Please choose item want to delete!",
+  "delete_item": "Are you sure delete these item?",
+
+  "alert_notallow": "Don't have permissions！",
+  "update_success": "Update success！"
+
+
+
+}

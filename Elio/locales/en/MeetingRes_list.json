@@ -1,0 +1,32 @@
+{
+  "export": "Export file",
+  "delete": "Delete",
+  "new": "New Booking",
+  "status": "Status",
+  "done": "Confirmed",
+  "pending": "Pending",
+  "cancel": "Canceled",
+  "keyword": "Search meetings",
+  "th.room": "Meeting Room",
+  "th.topic": "Meeting Topic",
+  "th.companyname": "Company Name",
+  "th.datetime": "Date & Time",
+  "th.applicant": "Applicant",
+  "th.headcount": "Headcount",
+  "th.status": "Status",
+  "page": "Items per page",
+  "perpage": "items",
+
+  "booking": {
+    "status": {
+      "pending": "Pending",
+      "approved": "Approved",
+      "cancel": "Canceled",
+      "notapprove": "Not Approved",
+      "reservation_pending": "Reservation Pending"
+    }
+  },
+
+  "alert.notallow": "Don't have permissions"
+
+}

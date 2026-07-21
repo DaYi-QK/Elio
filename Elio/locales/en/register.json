@@ -1,0 +1,18 @@
+{
+  "title": "Register User",
+  "userid": "Username",
+  "password": "Password",
+  "cfmpassword": "Confirm Password",
+  "register_with_zalo": "Sign up with Zalo",
+
+
+  "validatecode": "Validate Code",
+  "multilanguge": "Select Languge",
+  "savelogin": "Save Login",
+  "register": "Sign up",
+  "enterAccount": "Enter your account",
+  "enterPassword": "Enter your password",
+  "cfmPassword": "Confirm your password",
+
+  "entervalidcode": "Enter validate code"
+}

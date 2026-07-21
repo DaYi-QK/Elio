@@ -1,0 +1,37 @@
+{
+  "new": "新增",
+  "enterTitle": "請輸入標題",
+  "Query": "查詢",
+  "th-id": "id",
+  "th-parentnode": "父節點",
+  "th-Name": "名稱",
+  "th-Path": "路徑",
+  "th-Order": "排序",
+  "th-Enabled": "啟用",
+  "th-Group": "群組",
+  "th-Action": "執行動作",
+  "th-Icon": "圖示",
+  "th-Language": "語系",
+  "th-CreatedTime": "建立時間",
+  "th-ModifiedBy": "修改者",
+  "th-ModifiedTime": "修改時間",
+  "th-Delete": "刪除",
+  "btnDelete": "刪除目錄",
+  "page": "每頁顯示 ",
+  "perpage": "筆",
+
+  "title_detail": "新增目錄",
+  "menu_parentid": "父節點",
+  "menu_name": "名稱",
+  "menu_path": "路徑",
+  "menu_ord": "排序",
+  "menu_iswork": "啟用",
+  "menu_icon": "圖示",
+  "menu_group": "群組",
+  "menu_action": "執行動作",
+  "menu_lang": "語系",
+  "btn_cancel": "取消",
+  "btn_save": "存檔"
+
+
+}

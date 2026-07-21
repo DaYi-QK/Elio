@@ -1,0 +1,13 @@
+{
+  "icon_edit": "修改",
+  "icon_save": "存檔",
+  "update_title": "公司資訊",
+  "company_name": "公司名稱",
+  "phone_number": "連絡電話",
+  "address": "公司地址",
+  "linkggmaps": "請在此處貼上Google地圖的地址",
+  "link_address": "連結地圖公司地址（如適用）",
+  "logo_image": "標誌／個人頭像 (467x171)",
+  "select_image": "上傳照片",
+  "size_image": "容量 < 2MB (JPG, PNG)"
+}

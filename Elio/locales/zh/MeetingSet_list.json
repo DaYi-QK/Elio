@@ -1,0 +1,36 @@
+{
+  "delete": "刪除",
+  "new": "新增",
+
+  "all": "全部狀態",
+  "publish": "啟用",
+  "unpublish": "停用",
+
+  "keyword": "搜尋會議室",
+
+  "iswork": "啟用狀態",
+  "room": "會議室名稱",
+  "avaible": "每周",
+  "time": "開放時間",
+  "capacity": "可容納人數",
+  "updateby": "修改人",
+  "updateat": "修改時間",
+
+  "page": "每頁顯示",
+  "perpage": "筆",
+
+  "alert_notallow": "無權限!",
+  "alert_fail": "更新失敗！原因：",
+  "alert_failconnect": "無法連接到伺服器。",
+  "update_success": "更新成功!",
+
+  "select_row": "請先選擇要刪除的項目!",
+  "alert_sure": "確定要刪除選擇的項目嗎？"
+
+
+
+
+
+
+
+}

@@ -1,0 +1,23 @@
+{
+  "new": "新增",
+  "enterTitle": "請輸入標題",
+
+  "document_number": "單號",
+  "subject": "主旨",
+  "importance": "重要性",
+  "created_date": "建立日期",
+  "modified_by": "修改者",
+  "modified_date": "修改日期",
+  "status": "狀態",
+
+
+  "please_select": "請選擇",
+  "low": "低",
+  "normal": "普通",
+  "high": "高",
+
+  "page": "每頁顯示 ",
+  "perpage": "筆",
+
+  "all": "全部"
+}

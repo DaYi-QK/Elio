@@ -1,0 +1,16 @@
+{
+  "enterTitle": "請輸入標題",
+  "Query": "查詢",
+
+  "employee_id": "員工編號",
+  "employee_name": "員工名稱",
+  "department_name": "部門名稱",
+  "job_title": "職務",
+  "gender": "性別",
+  "created_time": "建立時間",
+  "modified_by": "修改者",
+  "modified_time": "修改時間",
+
+  "page": "每頁顯示 ",
+  "perpage": "筆"
+}

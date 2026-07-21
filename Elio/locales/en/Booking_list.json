@@ -1,0 +1,77 @@
+{
+  "export": "Export file",
+  "addnew": "Add new",
+  "delete": "Delete",
+  "enterTitle": "Fill you keyword",
+
+
+  "status": "Status",
+  "pending": "Pending",
+  "canceled": "Canceled",
+  "confirmed": "Confirmed",
+  "arrived": "Arrived",
+  "leave": "Left",
+
+
+  "th-Sort": "Sort",
+  "th-BookingNo": "BookingNo.",
+  "th-Room": "Room",
+  "th-Purpose": "Purpose",
+  "th-Company": "Company",
+
+  "th-AppointmentDate": "Date",
+  "th-AppointmentTime": "Time",
+  "th-Contacts": "Contact to",
+  "th-Headcount": "People",
+  "th-Status": "Status",
+  "th-InOut": "In/Out",
+  "th-In": "In",
+  "th-Out": "Out",
+  "th-Scanner": "Scanner",
+  "th-MetTime": "Meeting Time",
+
+
+
+
+
+  "modalBookingId": "BookingID",
+  "modalPurpose": "Purpose",
+  "modalDateTime": "Date&Time",
+  "modalMeetPeople": "Meeting with",
+  "modalStatus": "Status",
+  "modalCompany": "Company",
+  "modalContactPeople": "Contact",
+  "modalPhone": "Phone",
+  "modalParticipants": "Other people",
+  "closebtn": "Close",
+  "bookingStatus": {
+    "0": "Pending",
+    "1": "Confirm",
+    "2": "Canceled",
+    "3": "Arrived",
+    "4": "Left",
+    "5": "Met"
+
+  },
+
+
+
+
+  "page": "Show per ",
+  "perpage": "page",
+
+  "booking": {
+    "status": {
+      "pending": "Pending",
+      "confirmed": "Confirmed",
+      "canceled": "Canceled",
+      "arrived": "Arrived",
+      "leave": "Leave",
+      "met": "Met"
+
+    }
+  },
+
+  "alert_notallow": "Dont have permission！"
+
+}

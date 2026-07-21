@@ -1,0 +1,17 @@
+{
+  "addnewnotify": "公告發布設定新增",
+  "iswork": "公告發布",
+  "return": "返回列表",
+  "draf": "暫存",
+  "submit": "送審",
+
+  "notifytype": "公告分類",
+  "status": "審核狀態",
+  "notifytitle": "公告名稱(標題)",
+  "datepublish": "發布日期",
+
+  "content": "發布內容編輯",
+  "noidung": "輸入一些內容..."
+
+
+}

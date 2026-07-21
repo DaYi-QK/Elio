@@ -1,0 +1,29 @@
+{
+  "an_info": "Announcement Information",
+  "keyword": "Search",
+  "enterTitle": "Enter your keyword",
+  "createby": "Create by",
+
+  "title": "Title",
+  "datepublish": "Published",
+  "view": "View",
+
+  "latestAnn": "Latest Announcement",
+  "nodata": "No data found", 
+
+
+
+  "showperpage": "Show per page",
+  "menu_category": "Menu",
+
+  "notify_settings": "Notify Settings",
+  "notifications": "Notifications",
+  "nothavenotify": "There are no announcements.",
+
+  "note": "Place QR code in the green frame", 
+  "result": "Scan Result:", 
+  "openlink": "Open Link", 
+  "scanagain": "Scan Again"
+
+
+}

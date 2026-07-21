@@ -1,0 +1,53 @@
+{
+    "delete": "Delete",
+
+    "group": "Group",
+    "filename": "File name",
+    "type": "Type",
+    "createat": "Create at",
+    "createby": "Create by",
+
+    "page": "Show per",
+    "perpage": "page",
+
+    "upload": "Upload",
+    "return": "Return",
+
+    "menu_74": "Operation Manual",
+    "menu_75": "Customer infomation",
+    "menu_76": "F1 File",
+
+    "uploadby": "Upload by",
+    "datetime": "Date and time",
+    "user": "User",
+    "version": "Version",
+    "status": "Status",
+    "labelred": "Browsing history over the past month",
+
+    "close": "Close",
+    "isupload": "Uploading",
+
+    "recordstatus": {
+        "Pending": "Pending",
+        "Review": "Review",
+        "Approved": "Approved",
+        "Rejected": "Rejected",
+        "Download": "Download",
+        "View": "View",
+        "Delete": "Delete",
+        "Getback": "Getback"
+    },
+
+    "file": "File",
+    "cancel": "Cancel",
+    "download": "Download",
+
+
+    "nodata": "No data",
+    "loaderror": "Failed to load, data format error",
+    "noversion": "No version record",
+    "readerror": "Failed to read, please try again",
+    "alert.notallow": "No permission",
+    "alert_uploading": "Sorry, This file being edited by another person."
+
+}

@@ -1,0 +1,50 @@
+{
+  "delete": "Xóa",
+  "group": "Nhóm",
+  "filename": "Tên tệp",
+  "type": "Loại",
+  "createat": "Tạo lúc",
+  "createby": "Tạo bởi",
+  "page": "Hiển thị mỗi",
+  "perpage": "trang",
+  "upload": "Tải lên",
+  "return": "Trả lại",
+
+    "menu_74": "Hướng dẫn sử dụng",
+    "menu_75": "Dữ liệu khách hàng",
+    "menu_76": "Tài liệu F1",
+
+
+    "uploadby": "Người tải lên",
+    "datetime": "Ngày và giờ",
+    "user": "Người dùng",
+    "version": "Phiên bản",
+    "status": "Trạng thái",
+    "labelred": "Lịch sử duyệt web trong tháng qua",
+
+    "close": "Đóng",
+    "isupload": "Đang cập nhật",
+
+    "recordstatus": {
+        "Pending": "Đang chờ",
+        "Review": "Đang xem xét",
+        "Approved": "Đã duyệt",
+        "Rejected": "Đã từ chối",
+        "Download": "Tải xuống",
+        "View": "Xem",
+        "Delete": "Xóa",
+        "Getback": "Hoàn tác"
+    },
+
+    "file": "Tập tin",
+    "cancel": "Hủy",
+    "download": "Tải xuống",
+
+    "nodata": "Không có dữ liệu",
+    "loaderror": "Không tải được, lỗi định dạng dữ liệu",
+    "noversion": "Không có bản ghi phiên bản",
+    "readerror": "Không đọc được, vui lòng thử lại",
+    "alert.notallow": "Không có quyền",
+    "alert_uploading": "Tập tin này đang được chỉnh sửa bởi người khác."
+
+  }

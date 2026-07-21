@@ -1,0 +1,19 @@
+{
+  "title": "Login User",
+  "register": "Register new account",
+  "res_zalo": "Zalo register",
+  "zaloqr": "Scan the QR code to register",
+  "url": "Path",
+  "copy": "Copy",
+  "login_with_zalo": "Sign in with Zalo",
+  "userid": "Username",
+  "password": "Password",
+  "validatecode": "Validate Code",
+  "multilanguge": "Select Languge",
+  "savelogin": "Save Login",
+  "login": "Login",
+  "linelogin": "Line Login",
+  "enterAccount": "Enter your account",
+  "enterPassword": "Enter your password",
+  "entervalidcode": "Enter validate code"
+}

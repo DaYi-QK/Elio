@@ -1,0 +1,23 @@
+{
+  "filldata": "新會員綁定註冊",
+  "empcode": "員工編號",
+  "birthday": "出生年月日",
+  "ex": "例",
+  "pass": "密碼",
+  "cfmpass": "密碼確認",
+  "matchpass": "密碼相符",
+  "mismatch": "密碼不相符",
+  "save": "儲存",
+  "return": "返回",
+
+
+  "restitle": "新會員綁定註冊",
+
+  "alert_empno_empty": "員工編號空白，請輸入員工編號！",
+  "alert_birth_empty": "員工出生年月日，請輸入員工出生年月日！",
+  "alert_pwd_empty": "員工密碼，請輸入員工密碼！",
+  "alert_pwd2_empty": "員工密碼確認，請輸入員工密碼確認！",
+  "alert_pwd_mismatch": "密碼不相同，請重新輸入！",
+  "alert_register_success": "註冊成功，請使用帳號密碼登入"
+
+}

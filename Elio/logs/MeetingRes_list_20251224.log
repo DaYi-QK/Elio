@@ -1,0 +1,1 @@
+2025-12-24 11:09:14 - Cannot insert the value NULL into column 'Booking_Room', table 'A01.dbo.dk_Booking'; column does not allow nulls. INSERT fails.

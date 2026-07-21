@@ -1,0 +1,30 @@
+{
+  "an_info": "公 告 資 訊",
+  "keyword": "關鍵字",
+  "enterTitle": "請 輸入 關鍵 字",
+  "createby": "建立人員",
+
+  "title": "標題",
+  "datepublish": "發佈日期",
+  "view": "觀看次數",
+
+  "latestAnn": "最新公告",
+  "nodata": "查無資料", 
+
+
+
+  "showperpage": "每頁顯示",
+  "menu_category": "選單",
+
+  "notify_settings": "設定通知",
+  "notifications": "通知",
+  "nothavenotify": "沒有任何通知。",
+
+  "note": "將 QR 碼放入綠色框架內", 
+  "result": "掃描結果：", 
+  "openlink": "打開鏈接", 
+  "scanagain": "重新掃描"
+
+
+
+}

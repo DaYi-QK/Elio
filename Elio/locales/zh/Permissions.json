@@ -1,0 +1,36 @@
+{
+  "browse": "瀏覽",
+  "select_all": "全選",
+  "cancel_all": "全取消",
+  "archive": "存檔",
+  "reorganize": "重整",
+
+  "account": "帳號",
+  "name": "名稱",
+  "group": "群組",
+
+  "pass": "密碼",
+  "confirmpass": "密碼確認",
+
+  "checkall": "全選",
+
+  "search": "搜尋",
+  "add": "新增",
+  "edit": "編輯",
+  "delete": "刪除",
+  "table": "表格修改",
+  "review": "審核",
+  "upload": "上傳",
+  "download": "下載",
+
+
+  "alert.nullaccount": "請輸入帳號",
+  "alert.warning": "請輸入密碼與確認密碼",
+  "alert.notmatch": "密碼與確認密碼不一致",
+  "alert.nodefinited": "發生未知錯誤"
+  
+
+
+
+
+}

@@ -1,0 +1,58 @@
+{
+  "save": "Apply",
+  "topic": "Meeting Topic",
+  "room": "Meeting Room",
+  "room.hintDays": "Available Days",
+  "room.hintHours": "Time Slots",
+  "datetime": "Date & Time",
+  "people": "People attendant",
+  "applicant": "Applicant",
+  "other": "External Participants",
+  "choosecus": "Choose Customer",
+  "companyname": "Company Name",
+  "customername": "Customer Name",
+  "customerID": "Customer ID/Passport",
+  "contactto": "Contact Person",
+  "vehicletype": "Vehicle type",
+  "vehiclecumber": "Vehicle number",
+  "IsTruck": "IsTruck",
+  "phone": "Phone Number",
+  "note": "Note",
+
+  "success": "Booking created successfully",
+  "close": "Close",
+  "dow": {
+    "symbol": {
+      "1": "Mon",
+      "2": "Tue",
+      "3": "Web",
+      "4": "Thu",
+      "5": "Fri",
+      "6": "Sar",
+      "7": "Sun"
+    }
+  },
+
+  "IsLong": "Make a long-term appointment",
+
+  "selecttime": "Select time",
+  "startdate": "From",
+  "enddate": "To",
+  "toida": "Maximum",
+  "3thang": "3 months",
+
+
+  "cusbooking": "Customer booking list",
+  "search": "Text to search",
+
+  "mc-bookingid": "Booking ID",
+  "mc-bookingsubject": "Subject",
+  "mc-companyname": "Company",
+  "mc-bookingdate": "Date",
+  "mc-bookingtime": "Time",
+  "mc-meetpeople": "Contact to",
+  "select": "Select",
+
+  "room.conflict": "⚠️ Room {{room}} is already booked from {{start}} to {{end}}"
+
+}

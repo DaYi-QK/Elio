@@ -1,0 +1,17 @@
+{
+  "new": "新增",
+  "enterTitle": "請輸入標題",
+  "Query": "查詢",
+
+  "employeeName": "員工名稱",
+  "dateRange": "起訖日期",
+  "form": "表單",
+  "agent": "代理人員",
+  "remark": "備註",
+  "createTime": "建立時間",
+  "modifier": "修改者",
+  "modifyTime": "修改時間",
+
+  "page": "每頁顯示 ",
+  "perpage": "筆"
+}

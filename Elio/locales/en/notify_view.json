@@ -1,0 +1,24 @@
+{
+  "return": "Return",
+  "viewcount": "View",
+  "datepublish": "Date Published",
+  "enterTitle": "Fill your keyword",
+
+  "viewer": "User",
+  "viewsum": "Total view",
+  "lastview": "Last view",
+
+  "totaluser": "Total user access",
+  "totalview": "Total view",
+  "back": "Back",
+
+  "notify_settings": "Notify Settings",
+  "notifications": "Notifications",
+  "nothavenotify": "There are no announcements.",
+
+  "note": "Place QR code in the green frame", 
+  "result": "Scan Result:", 
+  "openlink": "Open Link", 
+  "scanagain": "Scan Again"
+
+}

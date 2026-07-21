@@ -1,0 +1,70 @@
+{
+  "export": "Xuất file",
+  "addnew": "Thêm mới",
+  "delete": "Xóa",
+  "enterTitle": "Điền từ khóa của bạn",
+
+  "status": "Trạng thái",
+  "pending": "Chờ xử lý",
+  "canceled": "Đã hủy",
+  "confirmed": "Đã xác nhận",
+  "arrived": "Đã đến",
+  "leave": "Đã rời đi",
+
+
+  "th-Sort": "Sắp xếp",
+  "th-BookingNo": "Số đặt chỗ",
+  "th-Room": "Phòng",
+  "th-Purpose": "Mục đích",
+  "th-Company": "Công ty",
+
+  "th-AppointmentDate": "Ngày",
+  "th-AppointmentTime": "Giờ",
+  "th-Contacts": "Liên hệ đến",
+  "th-Headcount": "Số người",
+  "th-Status": "Trạng thái",
+  "th-InOut": "Vào/Ra",
+  "th-In": "Vào",
+  "th-Out": "Ra",  
+  "th-Scanner": "Người quét",
+  "th-MetTime": "Giờ họp",
+
+
+  "modalBookingId": "Mã booking",
+  "modalPurpose": "Mục đích",
+  "modalDateTime": "Ngày giờ",
+  "modalMeetPeople": "Người gặp",
+  "modalStatus": "Trạng thái",
+  "modalCompany": "Công ty",
+  "modalContactPeople": "Người liên hệ",
+  "modalPhone": "Điện thoại",
+  "modalParticipants": "Người đi cùng",
+  "closebtn": "Đóng",
+  "bookingStatus": {
+    "0": "Chờ xác nhận",
+    "1": "Đã xác nhận",
+    "2": "Đã hủy",
+    "3": "Đã đến",
+    "4": "Đã rời đi",
+    "5": "Đã gặp"
+
+  },
+
+  "page": "Hiển thị mỗi ",
+  "perpage": "trang",
+
+  "booking": {
+    "status": {
+      "pending": "Chờ duyệt",
+      "confirmed": "Đã duyệt",
+      "canceled": "Đã hủy",
+      "arrived": "Đã đến",
+      "leave": "Đã rời đi",
+      "met": "Đã gặp"
+
+    }
+  },
+
+  "alert_notallow": "Không có quyền！"
+
+}

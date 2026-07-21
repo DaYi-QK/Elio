@@ -1,0 +1,24 @@
+{
+  "group": "Nhóm",
+  "filename": "Tên tệp",
+  "createby": "Tạo bởi",
+  "status": "Trạng thái",
+  "pending": "Chờ xử lý",
+  "approve": "Đã phê duyệt",
+  "reject": "Từ chối",
+  "cancel": "Hủy",
+  "save": "Gửi",
+  "filenametxt": "Tên tệp",
+  "allowuser": "Người dùng truy cập",
+  "content": "Nội dung",
+  "comment": "Bình luận",
+  "department": "Bộ phận",
+  "return": "Trả lại",
+  "select": "Lưu",
+
+    "updatebigversion": "Cập nhật phiên bản lớn",
+    "menu_74": "Hướng dẫn vận hành",
+    "menu_75": "Thông tin khách hàng",
+    "menu_76": "Tệp F1"
+
+}

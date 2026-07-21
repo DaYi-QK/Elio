@@ -1,0 +1,12 @@
+{
+  "add":"Thêm mới",
+  "enterTitle": "Vui lòng nhập tiêu đề",
+  "Query": "Truy vấn",
+  "account": "Tài khoản",
+  "name": "Tên",
+  "created_time": "Thời gian tạo",
+  "modified_by": "Được sửa đổi bởi",
+  "modified_time": "Thời gian sửa đổi",
+  "page": "Hiển thị ",
+  "perpage": "mỗi trang "
+}

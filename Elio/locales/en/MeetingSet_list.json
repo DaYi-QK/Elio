@@ -1,0 +1,25 @@
+{
+  "delete": "Delete",
+  "new": "New",
+  "all": "All",
+  "publish": "Enabled",
+  "unpublish": "Disabled",
+  "keyword": "Search meeting rooms",
+  "iswork": "Enabled Status",
+  "room": "Meeting Room Name",
+  "avaible": "Weekly",
+  "time": "Open Hours",
+  "capacity": "Capacity",
+  "updateby": "Updated By",
+  "updateat": "Updated At",
+  "page": "Items per page",
+  "perpage": "items",
+
+  "alert_notallow": "Don't have permissions!",
+  "alert_fail": "Update Fail! Reason:",
+  "alert_failconnect": "Fail to connect to server.",
+  "update_success": "Update success!",
+
+  "select_row": "Please choose item want to delete!",
+  "alert_sure": "Are you sure delete this item？"
+}

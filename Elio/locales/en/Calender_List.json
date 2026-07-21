@@ -1,0 +1,30 @@
+{
+  "week_prefix": "Week",
+  "all_day": "All Day",
+  "view_week": "Week",
+  "view_day": "Day",
+  "btn.add": "+ Add new",
+
+  "tt_info": "Event information",
+  "tt_title": "Title",
+  "tt_dept": "Department",
+  "tt_start": "Start",
+  "tt_end": "End",
+
+  "alert.notallow": "Not allow！",
+  "confirm_delete": "Are you sure you want to delete this event?",
+  "delete_success": "The event has been successfully deleted!",
+  "delete_fail": "Error: Unable to delete this event!",
+
+  "alert.empty_title": "Please enter a title!",
+  "update_success": "The event has been successfully updated!",
+  "update_fail": "Error: Unable to update the event.",
+
+  "btn.edit": "Edit",
+  "btn.delete": "Delete",
+  "btn.save": "Save",
+  "btn.cancel": "Cancel",
+
+  "tt_content": "Description"
+
+}

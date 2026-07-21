@@ -1,0 +1,14 @@
+{
+  "add": "Add",
+  "enterTitle": "Please enter a title",
+  "Query": "Query",
+
+  "enabled_status": "Enabled Status",
+  "group_name": "Group Name",
+  "created_time": "Created Time",
+  "modified_by": "Modified By",
+  "modified_time": "Modified Time",
+
+  "page": "Show ",
+  "perpage": "per page "
+}

@@ -1,0 +1,71 @@
+{
+  "export": "匯出文件",
+  "addnew": "新增",
+  "delete": "刪除",
+  "enterTitle": "搜尋會議",
+
+
+  "status": "狀態",
+  "pending": "待審核",
+  "canceled": "已確認",
+  "confirmed": "已取消",
+  "arrived": "到達",
+  "leave": "離開",
+
+  "th-Sort": "排序",
+  "th-BookingNo": "預約編號",
+  "th-Room": "會議室",
+  "th-Purpose": "拜訪目的",
+  "th-Company": "公司名稱",
+  "th-AppointmentDate": "預約日期",
+  "th-AppointmentTime": "預約時間",
+  "th-Contacts": "拜訪對象",
+  "th-Headcount": "人數",
+  "th-Status": "狀態",
+  "th-InOut": "入/出",
+  "th-In": "進入",
+  "th-Out": "離開",
+  "th-Scanner": "接見人",
+  "th-MetTime": "時間",
+
+
+  "modalBookingId": "預訂代碼",
+  "modalPurpose": "目的",
+  "modalDateTime": "日期和時間",
+  "modalMeetPeople": "遇見的人",
+  "modalStatus": "狀態",
+  "modalCompany": "公司",
+  "modalContactPeople": "聯絡人",
+  "modalPhone": "電話號碼",
+  "modalParticipants": "陪同人員",
+  "closebtn": "關閉",
+  "bookingStatus": {
+    "0": "等待確認",
+    "1": "確認的",
+    "2": "取消",
+    "3": "到達",
+    "4": "離開",
+    "5": "會談結束"
+
+  },
+
+  "page": "每頁顯示 ",
+  "perpage": "筆",
+
+  "booking": {
+    "status": {
+      "pending": "待確認",
+      "confirmed": "已確認",
+      "canceled": "已取消",
+      "arrived": "到達",
+      "leave": "離開",
+      "met": "會談結束"
+
+    }
+  },
+
+
+  "alert_notallow": "無權限！"
+
+
+}

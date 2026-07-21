@@ -1,0 +1,30 @@
+{
+  "browse": "Duyệt",
+  "select_all": "Chọn tất cả",
+  "cancel_all": "Hủy tất cả",
+  "archive": "Lưu trữ",
+  "reorganize": "Sắp xếp lại",
+  "account": "Tài khoản",
+  "name": "Tên",
+  "group": "Nhóm",
+
+  "pass": "Mật khẩu",
+  "confirmpass": "Xác nhận mật khẩu",
+
+  "checkall": "Chọn tất cả",
+
+  "search": "Tìm kiếm",
+  "add": "Thêm",
+  "edit": "Sửa",
+  "delete": "Xóa",
+  "table": "Sửa bảng",
+  "review": "Xem xét",
+  "upload": "Tải lên",
+  "download": "Tải xuống",
+
+  "alert.nullaccount": "Vui lòng nhập tài khoản",
+  "alert.warning": "Vui lòng nhập mật khẩu và xác nhận mật khẩu",
+  "alert.notmatch": "Mật khẩu và xác nhận mật khẩu không khớp",
+  "alert.nodefinited": "Đã xảy ra lỗi không xác định"
+
+}

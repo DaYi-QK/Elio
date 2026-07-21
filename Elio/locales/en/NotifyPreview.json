@@ -1,0 +1,24 @@
+{
+  "publishnotify": "Notify pending",
+  "all": "All",
+  "publish": "Enable",
+  "unpublish": "Disable",
+  "search": "Type to search",
+
+  "iswork": "IsWork",
+  "department": "Department",
+  "titlenotify": "Title",
+  "status": "Status",
+  "createby": "Create by",
+  "createdate": "Create date",
+
+  "showperpage": "Show per page",
+
+  "alert.notallow": "Don't have permissions",
+  "update_success": "Update success!"
+
+  
+
+
+
+}

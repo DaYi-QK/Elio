@@ -1,0 +1,12 @@
+{
+  "new": "Mới",
+  "browse": "Duyệt",
+  "reorganize": "Sắp xếp lại",
+  "doc_type": "Tên danh mục",
+  "table_name": "Tên bảng",
+  "main_category": "Danh mục chính",
+  "sub_category": "Danh mục phụ",
+  "checkbox": "Tất cả các quyền người dùng được bật theo mặc định",
+  "itemname_en": "Tên tiếng anh",
+  "itemname_vi": "Tên tiếng việt"
+}

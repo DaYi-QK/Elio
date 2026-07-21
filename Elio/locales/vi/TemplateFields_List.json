@@ -1,0 +1,12 @@
+{
+  "new": "Mới",
+  "enterTitle": "Vui lòng điền tiêu đề",
+  "Query": "Truy vấn",
+  "doc_type": "Loại tài liệu",
+  "table_name": "Tên bảng",
+  "created_time": "Thời gian tạo",
+  "modified_by": "Được sửa đổi bởi",
+  "modified_time": "Thời gian sửa đổi",
+  "page": "Hiển thị ",
+  "perpage": "mỗi trang "
+}

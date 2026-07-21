@@ -1,0 +1,32 @@
+{
+  "export": "Xuất file",
+  "delete": "Xóa",
+  "new": "Tạo lịch hẹn",
+  "status": "Trạng thái",
+  "done": "Đã xác nhận",
+  "pending": "Đang chờ",
+  "cancel": "Đã hủy",
+  "keyword": "Tìm cuộc họp",
+  "th.room": "Phòng họp",
+  "th.topic": "Chủ đề họp",
+  "th.companyname": "Tên công ty",
+  "th.datetime": "Ngày & Giờ",
+  "th.applicant": "Người đăng ký",
+  "th.headcount": "Số người",
+  "th.status": "Trạng thái",
+  "page": "Hiển thị mỗi",
+  "perpage": "trang",
+
+  "booking": {
+    "status": {
+      "pending": "Chờ",
+      "approved": "Đã duyệt",
+      "cancel": "Đã hủy",
+      "notapprove": "Không duyệt",
+      "reservation_pending": "Chờ duyệt"
+    }
+  },
+
+  "alert.notallow": "Không có quyền truy cập"
+
+}

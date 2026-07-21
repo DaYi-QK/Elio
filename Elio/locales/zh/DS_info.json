@@ -1,0 +1,39 @@
+{
+  "aa": "已登記",
+  "bb": "已進入",
+  "cc": "已收貨",
+  "dd": "已離開",
+
+  "detail": "詳細內容",
+
+  "deliveryno": "配送編號",
+  "companyName": "公司名稱",
+  "driverName": "司機姓名",
+  "driverID": "身分證/居留證",
+  "driverPhone": "電話",
+  "date": "日期",
+  "otherPerson": "同行人員",
+  "vehicleNumber": "車牌號碼",
+  "goods": "配送貨物",
+  "receipt_image": "確認圖片",
+
+
+  "status": "狀態",
+
+  "previewimg": "預覽圖片",
+  "opencamera": "開啟相機",
+  "imagenull": "沒有圖片",
+  "saveimg": "儲存",
+  "imgalert": "請先拍照.",
+
+
+  "txtsuccess": "確認成功",
+
+  "timein": "入 ",
+  "timereceived": "已收到 ",
+  "timeout": "出 ",
+  "btnSubmit": "儲存",
+
+
+  "logout": "登出"
+}

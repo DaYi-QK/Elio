@@ -1,0 +1,60 @@
+{
+  "download": "Download item attach: ",
+  "revise": "Revise",
+  "clone": "Clone",
+  "new": "New",
+  "savet": "Save",
+  "appendix": "Appendix",
+  "browse": "Browse",
+  "transmit": "Transmit",
+  "affidavit": "Affidavit",
+  "void": "Void",
+  "cancel": "Cancel",
+  "reorganize": "Reorganize",
+
+
+  "singlelist": "Single List: ",
+  "ordernumber": "Order Number: ",
+  "state": "State: ",
+  "purpose": "Purpose: ",
+  "importance": "Importance: ",
+
+  "seri-number": "Serial number",
+  "sent-success": "Sent successfully!",
+  "sure": "Sure",
+  "return-process": "Return Process",
+  "notice": "※Please select the [Customs No.] to be returned or select [Person who filled out the form] to be returned】",
+
+
+  "seq": "No.",
+  "stageNo": "Stage No.",
+  "approvalRole": "Approval Role",
+  "approver": "Approver",
+  "delegateApprover": "Delegate Approver",
+  "approvalResult": "Approval Result",
+  "signer": "Signer",
+  "approvalComment": "Approval Comment",
+
+  "approvalCommentLabel": "Approval Comment",
+  "approvalCommentNote": "※ If you have no comments, you can leave this blank and click Submit to complete the approval.",
+  "submit": "Submit",
+
+
+  "approvalFlowTitle": "Approval Flow",
+
+  "originalApprover": "Original Approver",
+
+  "attachmentsTitle": "Attachments",
+  "close": "Close",
+  "uploadFilesTitle": "Upload Files",
+  "upload": "Upload",
+  "attachmentFileName": "File Name",
+  "uploadDate": "Uploaded On"
+
+
+
+
+
+
+
+}

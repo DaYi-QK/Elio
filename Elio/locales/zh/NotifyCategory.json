@@ -1,0 +1,30 @@
+{
+  "anncat_title": "公告分類設定",
+  "all": "全部",
+  "enable": "啟用",
+  "disable": "停用",
+  "search": "搜尋...",
+  "delete": "刪除",
+  "addnew": "新增分類",
+
+  "status": "啟用狀態",
+  "typecode": "分類代號",
+  "typename": "分類名稱",
+  "department": "部門",
+  "sort": "順序",
+  "createdate": "建立日期",
+  "editdate": "修改日期",
+
+  "showperpage": "每頁顯示",
+
+  "update_success": "更新成功",
+
+  "alert.notallow": "無權限",
+
+  "confirm_select": "請先選擇要刪除的項目",
+  "confirm_delete": "確定要刪除選擇的項目嗎?"
+
+
+
+
+}

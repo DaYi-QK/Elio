@@ -1,0 +1,53 @@
+{
+  "save": "Save",
+  "reject": "Cancel Booking",
+  "confirm": "Complete/Confirmed",
+  "bookingno": "Booking Number",
+  "purpose": "Purpose of Visit",
+  "datetime": "Date & Time",
+  "meetpeople": "Contact Person",
+  "room": "Meeting Room",
+  "room.hintHours": "Time",
+
+
+  "company": "Company Name",
+  "name": "Contact Person",
+  "phone": "Phone Number",
+  "email": "E-mail",
+  "otherpeople": "Participants",
+
+  "vehicletype": "Vehicle Type",
+  "vehiclecumber": "Vehicle Number",
+  "customername": "Customer Name",
+  "customerID": "Customer ID",
+  "customerIDhint": "※Provide the ID number (ID card/passport number) to be filled in upon entry and exit on the day.",
+  "note": "Note",
+  "IsTruck": "IsTruck",
+
+  "welcome": " Hello Mr./Ms. ",
+  "address": "Address",
+  "phonecompany": "Phone",
+  "detail": "Details",
+  "date": "Date",
+  "time": "Time",
+  "status": "Status",
+  "info": "Upon arrival, please present the screen below",
+  "send": "Confirm and send email",
+
+  "subjectmail": "Booking status updated",
+  "subjectcancel": "Notice of cancellation of booking ",
+  "sttcancel": "Canceled",
+
+  "txtsuccess": "Application Successful",
+  "close": "Close",
+
+
+  "statusConfirm": "【Status Changed: Confirmed】",
+  "alert.emailSent": "Email sent successfully",
+  "alert.emailFailed": "Failed to send email",
+
+  "email.invalid": "Invalid email!",
+  "email.duplicated": "Duplicate email!"
+
+
+}

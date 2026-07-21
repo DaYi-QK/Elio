@@ -1,0 +1,41 @@
+{
+  "browse": "Browse",
+  "archive": "Archive",
+  "reorganize": "Reorganize",
+
+  "doc_type": "Document Type",
+  "table_name": "Table Name",
+  "main_category": "Main Category",
+  "sub_category": "Sub Category",
+  "importance": "Importance",
+  "please_select": "Please Select",
+  "low": "Low",
+  "normal": "Normal",
+  "high": "High",
+  "custom_subject": "Custom Subject",
+  "disable_custom_subject": "Do not use custom subject",
+  "notes": "Notes",
+
+  "single_head": "Single head",
+
+  "serial_number": "Serial Number",
+  "primary_key": "Primary Key",
+  "custom_field_title": "Custom Field Title",
+  "custom_field_name": "Custom Field Name",
+  "display_order": "Display Order",
+  "is_enabled": "Is Enabled",
+  "is_required": "Is Required",
+  "control_type": "Control Type",
+  "data_type": "Data Type",
+  "field_length": "Field Length",
+  "decimal_places": "Decimal Places",
+  "default_value": "Default Value",
+  "is_editable": "Is Editable",
+  "validation_rule": "Validation Rule",
+  "validation_message": "Validation Message",
+  "custom_field_options": "Custom Field Options",
+
+  "single": "Single"
+
+
+}

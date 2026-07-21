@@ -1,0 +1,18 @@
+{
+  "new": "New",
+  "Query": "Query",
+  "enterTitle": "Please fill title",
+
+  "employeeName": "Employee Name",
+  "dateRange": "Date Range",
+  "form": "Form",
+  "agent": "Agent",
+  "remark": "Remark",
+  "createTime": "Create Time",
+  "modifier": "Modifier",
+  "modifyTime": "Modify Time",
+
+
+  "page": "Show ",
+  "perpage": "per page "
+}

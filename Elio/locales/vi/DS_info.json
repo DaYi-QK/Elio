@@ -1,0 +1,41 @@
+{
+  "aa": "Đã đăng ký",
+  "bb": "Đã vào",
+  "cc": "Đã nhận",
+  "dd": "Đã rời khỏi",
+
+  "detail": "Chi tiết",
+
+  "deliveryno": "Mã giao hàng",
+  "companyName": "Tên công ty",
+  "driverName": "Tài xế",
+  "driverID": "ID/CCCD",
+  "driverPhone": "Điện thoại",
+  "date": "Ngày",
+  "otherPerson": "Người đi cùng",
+  "vehicleNumber": "Biển số xe",
+  "goods": "Hàng giao",
+  "receipt_image": "Ảnh xác nhận",
+
+
+  "status": "Trạng thái",
+
+  "previewimg": "Xem trước ảnh",
+  "opencamera": "Mở camera",
+  "imagenull": "Không có ảnh",
+  "saveimg": "Lưu",
+  "imgalert": "Vui lòng chọn ảnh trước.",
+
+
+  "txtsuccess": "Xác nhận thành công",
+
+  "timein": "Vào ",
+  "timereceived": "Nhận ",
+  "timeout": "Ra ",
+  "btnSubmit": "Lưu",
+
+
+  "logout": "Thoát"
+
+
+}

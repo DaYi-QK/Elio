@@ -1,0 +1,15 @@
+{
+  "title": "Đăng ký người dùng",
+  "userid": "Tên người dùng",
+  "password": "Mật khẩu",
+  "cfmpassword": "Xác nhận mật khẩu",
+  "register_with_zalo": "Đăng ký bằng Zalo",
+  "validatecode": "Mã xác nhận",
+  "multilanguge": "Chọn ngôn ngữ",
+  "savelogin": "Lưu đăng nhập",
+  "register": "Đăng ký",
+  "enterAccount": "Nhập tài khoản của bạn",
+  "enterPassword": "Nhập mật khẩu của bạn",
+  "cfmPassword": "Xác nhận mật khẩu của bạn",
+  "entervalidcode": "Nhập mã xác nhận"
+}

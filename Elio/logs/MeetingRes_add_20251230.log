@@ -1,0 +1,2 @@
+2025-12-30 08:22:56 - Cannot insert the value NULL into column 'MRBooking_CompanyName', table 'A01.dbo.dk_MRBooking'; column does not allow nulls. INSERT fails.
+2025-12-30 08:22:56 - Cannot insert the value NULL into column 'MRBooking_CompanyName', table 'A01.dbo.dk_MRBooking'; column does not allow nulls. INSERT fails.

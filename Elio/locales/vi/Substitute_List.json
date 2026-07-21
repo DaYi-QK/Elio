@@ -1,0 +1,15 @@
+{
+  "new": "Mới",
+  "Query": "Truy vấn",
+  "enterTitle": "Vui lòng điền tiêu đề",
+  "employeeName": "Tên nhân viên",
+  "dateRange": "Phạm vi ngày",
+  "form": "Biểu mẫu",
+  "agent": "Đại lý",
+  "remark": "Ghi chú",
+  "createTime": "Thời gian tạo",
+  "modifier": "Người sửa đổi",
+  "modifyTime": "Thời gian sửa đổi",
+  "page": "Hiển thị ",
+  "perpage": "mỗi trang "
+}

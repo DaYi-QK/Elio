@@ -1,0 +1,23 @@
+{
+  "new": "New",
+  "enterTitle": "Please enter a title",
+
+  "document_number": "Document Number",
+  "subject": "Subject",
+  "importance": "Importance",
+  "created_date": "Created Date",
+  "modified_by": "Modified By",
+  "modified_date": "Modified Date",
+  "status": "Status",
+
+  "please_select": "Please Select",
+  "low": "Low",
+  "normal": "Normal",
+  "high": "High",
+
+  "page": "Show ",
+  "perpage": "per page ",
+
+  "all": "All"
+
+}

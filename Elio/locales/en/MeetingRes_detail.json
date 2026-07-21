@@ -1,0 +1,136 @@
+{
+  "return": "Return",
+  "save": "Save",
+  "topic": "Meeting Topic",
+  "cancel": "Cancel Booking",
+  "done": "Complete/Confirmed",
+  "sendmail": "Send Email",
+
+  "room": "Meeting Room",
+  "room.hintDays": "Available Days",
+  "room.hintHours": "Time Slots",
+  "datetime": "Date & Time",
+  "people": "Attendees",
+  "applicant": "Internal Users",
+  "other": "External Participants",
+
+
+  "companyname": "Company Name",
+  "contactto": "Contact Person",
+  "phone": "Phone Number",
+  "participant": "Participant",
+
+  "choosecus": "Choose Customer",
+  "IsLong": "Make a long-term appointment",
+
+
+
+
+  "dow": {
+    "symbol": {
+      "1": "Mon",
+      "2": "Tue",
+      "3": "Wed",
+      "4": "Thu",
+      "5": "Fri",
+      "6": "Sat",
+      "7": "Sun"
+    }
+  },
+
+  "weekday": {
+    "monday": "Monday",
+    "tuesday": "Tuesday",
+    "wednesday": "Wednesday",
+    "thursday": "Thursday",
+    "friday": "Friday",
+    "saturday": "Saturday",
+    "sunday": "Sunday"
+  },
+
+
+  "email": "Email",
+  "customername": "Customer Name",
+  "customerID": "ID/Passport",
+  "vehicletype": "Vehicle type",
+  "vehiclecumber": "Vehicle number",
+  "IsTruck": "Is Truck",
+  "note": "Note",
+
+
+
+  "processing": "Processing, please wait...",
+
+
+    "selecttime": "Choose date",
+  "startdate": "Start",
+     "enddate": "End",
+  "toida": "Maximum",
+  "3thang": "3 month",
+
+
+  "room.conflict": "⚠️ Room {{room}} has been booked {{start}}–{{end}}",
+  "room.invalid_day": "⚠️ The room you selected is unavailable on the customer's date.。",
+  "room.invalid_time": "⚠️ The reservation time is outside the room's operating hours.。",
+  "room.available_slots": "💡 Available Time Slots: ",
+
+
+  "alert_date": "Please select date frist.",
+
+
+  "cusbooking": "Customer booking list",
+  "search": "Text to search",
+
+  "mc-bookingid": "Booking ID",
+  "mc-bookingsubject": "Subject",
+  "mc-companyname": "Company",
+  "mc-bookingdate": "Date",
+  "mc-bookingtime": "Time",
+  "mc-meetpeople": "Contact to",
+  "select": "Select",
+
+
+  "date_col": "Date",
+  "time_col": "Time",
+  "location_col": "Location",
+  "status_col": "Status",
+  "total_days": "Total days",
+  "delete": "Delete",
+
+  "listdate_period": "List of dates in the time period",
+  "time": "Time",
+  "date": "Date",
+  "close": "Close",
+  "status_canceled": "Canceled",
+    "review": "Review",
+
+    "status_0": "Pending",
+  "status_1": "Approved",
+  "status_2": "Canceled",
+  "status_3": "Not approved",
+
+  "del_header": "Are you sure you want to cancel?",
+  "lbReason": "Cancellation reason",
+  "confirm": "Confirm",
+
+  "alert_success": "Reserved canceled successfully!",
+
+
+  "rev_header": "Meeting Room Review",
+  "lb_confirm": "Are you sure you want to approve this meeting room reservation?",
+  "lb_alert": "※ After approval, if changes are needed, a new approval request must be submitted. Please confirm again.",
+  "notapprove": "Not Approved",
+  "approve": "Approved",
+
+  "null_date": "Date cannot be empty",
+  "null_employee": "Internal user cannot be empty",
+  "null_time": "Time cannot be empty"
+
+
+
+
+
+
+
+
+}

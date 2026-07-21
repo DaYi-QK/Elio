@@ -1,0 +1,32 @@
+{
+    "group": "Group",
+    "filename": "File name",
+    "createby": "Create by",
+    "status": "Status",
+
+
+    "pending": "Pending",
+    "approve": "Approved",
+    "reject": "Reject",
+
+
+    "cancel": "Cancel",
+    "save": "Submit",
+
+    "filenametxt": "File name",
+    "allowuser": "Access user",
+    "content": "Content",
+
+    "comment": "Comment",
+
+    "department": "Department",
+
+    "return": "Return",
+    "select": "Save",
+
+    "updatebigversion": "Update Big Version",
+    "menu_74": "Operation Manual",
+    "menu_75": "Customer Information",
+    "menu_76": "F1 File"
+
+}

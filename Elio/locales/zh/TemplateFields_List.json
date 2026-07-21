@@ -1,0 +1,15 @@
+{
+  "new": "新增",
+  "enterTitle": "請輸入標題",
+  "Query": "查詢",
+
+  "doc_type": "單別",
+  "table_name": "資料表名稱",
+  "created_time": "建立時間",
+  "modified_by": "修改者",
+  "modified_time": "修改時間",
+
+
+  "page": "每頁顯示 ",
+  "perpage": "筆 "
+}

@@ -1,0 +1,55 @@
+{
+  "save": "Đăng ký",
+  "bookingno": "Mã đặt lịch",
+  "purpose": "Mục đích",
+  "datetime": "Ngày & Giờ",
+  "meetpeople": "Người gặp",
+  "room": "Phòng họp",
+  "room.hintDays": "Ngày khả dụng",
+  "room.hintHours": "Khung giờ",
+  "company": "Tên công ty",
+  "name": "Người đặt lịch",
+  "phone": "Số điện thoại",
+  "email": "E-mail",
+  "otherpeople": "Người đi cùng",
+  "tooltext": "Thêm người đi cùng",
+
+  "name2": "Họ và tên",
+  "email2": "E-mail",
+  "email.invalid": "Định dạng Email không phù hợp",
+  "email.duplicated": "Email trùng với người liên hệ",
+  "email.duplicated2": "Email đã trùng",
+
+  "welcome": "Xin chào Ông/Bà",
+  "address": "Địa chỉ",
+  "phonecompany": "Điện thoại",
+  "detail": "Chi tiết",
+  "date": "Ngày đặt lịch",
+  "time": "Thời gian đặt lịch",
+  "status": "Trạng thái",
+  "txtsuccess": "Đăng ký thành công",
+  "close": "Đóng",
+  "department": "Phòng ban",
+  "return": "Hủy",
+  "select": "Lưu",
+
+  "dow": {
+    "symbol": {
+      "1": "T2",
+      "2": "T3",
+      "3": "T4",
+      "4": "T5",
+      "5": "T6",
+      "6": "T7",
+      "7": "CN"
+    }
+  },
+  "vehicletype": "Loại xe",
+  "vehiclecumber": "Biển số xe",
+  "customername": "Tên khách hàng",
+  "customerID": "CCCD/Hộ chiếu",
+  "note": "Khác",
+  "IsTruck": "Xe tải",
+
+  "statusChange": "【Trạng thái: Chờ duyệt】"
+}

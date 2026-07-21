@@ -1,0 +1,53 @@
+{
+    "search":"Fill to search",
+
+    "all":"All",
+    "pending": "Pending",
+    "approved": "Approved",
+    "rejected": "Rejected",
+
+    "delete": "Delete",
+    "upload": "Upload file",
+
+    "group": "Group",
+    "filename": "File name",
+    "type": "Type",
+    "modified_time": "Modify at",
+    "modified_by": "Modify by",
+    "state": "Status",
+
+    "page": "Show per",
+    "perpage": "page",
+
+    "status":{
+        "pending": "Pending",
+        "approved": "Approved",
+        "return": "Return"
+    },
+
+    "getback": "Get back",
+    "confirm_getback": "Are you sure you want to withdraw this application?",
+    "alert_success": "Withdraw success",
+    "alert_fail": "Fail",
+
+    
+    "menu_74": "Operation Manual",
+    "menu_75": "Customer infomation",
+    "menu_76": "F1 File",
+
+    "reviewer": "Reviewer",
+    "newstatus": "Status",
+    "content": "Content",
+
+    "close": "Close",
+
+    "alert.notallow": "No permission",
+    "alert.deleteselect": "Please select the item to delete first",
+    "alert.confirmdelete": "Are you sure you want to delete the selected items?",
+
+    "was_approve": "This file has been approved and cannot be returned."
+
+
+
+
+}

@@ -1,0 +1,55 @@
+{
+  "download": "附件下載: ",
+  "revise": "修改",
+  "clone": "複製",
+  "new": "新增",
+  "savet": "暫存",
+  "appendix": "附件",
+  "browse": "瀏覽",
+  "transmit": "傳送",
+  "affidavit": "加簽",
+  "void": "作廢",
+  "cancel": "取消",
+  "reorganize": "重整",
+
+
+  "singlelist": "單別: ",
+  "ordernumber": "單號 ",
+  "state": "狀態 ",
+  "purpose": "主旨 ",
+  "importance": "重要性 ",
+
+  "seri-number": "序號",
+  "sent-success": "已發送成功！",
+  "sure": "確定",
+  "return-process": "退回流程",
+  "notice": "※請選擇要退回的【關號】或選擇退回【填表人】",
+
+
+  "seq": "序",
+  "stageNo": "關號",
+  "approvalRole": "簽核角色",
+  "approver": "簽核人員",
+  "delegateApprover": "代簽人員",
+  "approvalResult": "簽核結果",
+  "signer": "簽核人員",
+  "approvalComment": "簽核意見",
+
+  "approvalCommentLabel": "簽核意見",
+  "approvalCommentNote": "※若無意見，不需填寫任何資料，送出即可完成簽核",
+  "submit": "送出",
+
+  "approvalFlowTitle": "簽核流程",
+
+  "originalApprover": "(原)審核人員",
+
+  "attachmentsTitle": "附件檔案",
+  "close": "關閉",
+  "uploadFilesTitle": "上傳檔案",
+  "upload": "上傳",
+  "attachmentFileName": "附件檔名",
+  "uploadDate": "上傳日期"
+
+
+
+}

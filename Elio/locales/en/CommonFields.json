@@ -1,0 +1,31 @@
+{
+  "save": "Save",
+  "reorganize": "Reorganize",
+  "sfs": "Shared field settings",
+
+
+  "serial_no": "Serial No.",
+  "actions": "Actions",
+  "custom_field_label": "Custom Field Label",
+  "custom_field_name": "Custom Field Name",
+  "mapped_table_name": "Mapped Table Name",
+  "display_order": "Display Order",
+  "enabled": "Enabled",
+  "required": "Required",
+  "control_type": "Control Type",
+  "data_type": "Data Type",
+  "field_length": "Field Length",
+  "decimal_places": "Decimal Places",
+  "default_value": "Default Value",
+  "validation_rule": "Validation Rule",
+  "validation_message": "Validation Message",
+  "custom_field_options": "Custom Field Options",
+  "notes": "Notes",
+  "header_or_detail": "Header / Detail",
+  "formula": "Formula",
+
+
+  "cfs": "Calculation formula settings"
+
+
+}

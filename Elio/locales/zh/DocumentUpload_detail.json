@@ -1,0 +1,22 @@
+{
+    "typename":"分類名稱",
+    "cancel": "取消",
+    "upload": "上傳",
+    "file": "選擇檔案",
+    "choosefile": "選擇檔案",
+    "nofile": "未選擇檔案",
+    "allowfile": "支援",
+    "preview": "預覽",
+    "nodata": "尚未選擇檔案",
+
+    "filecode": "文件代碼",
+    "filename": "文件名稱",
+    "download": " 下載",
+    "alert.notallow": "您没有权限下载此文件！",
+
+    "confirmupload": "确认继续更新",
+    "askconfirm": "您是否还在编辑此文件？",
+    "btncontinue": "继续",
+    "stop": "停止"
+
+}

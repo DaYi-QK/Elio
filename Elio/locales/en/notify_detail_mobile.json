@@ -1,0 +1,24 @@
+{
+  "notify_content_title": "Announcement Information",
+
+  "notify": "Announcement",
+
+  "viewcount": "User Read",
+  "datepublish": "Published",
+  "back": "Back",
+  "markread": "Mark as read",
+  "alert.asread": "Marked as read successfully",
+  "asread": "Read",
+
+  "notify_settings": "Notify Settings",
+  "notifications": "Notifications",
+  "nothavenotify": "There are no announcements.",
+
+  "note": "Place QR code in the green frame", 
+  "result": "Scan Result:", 
+  "openlink": "Open Link", 
+  "scanagain": "Scan Again"
+
+
+
+}

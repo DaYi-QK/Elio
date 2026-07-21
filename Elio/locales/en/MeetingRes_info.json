@@ -1,0 +1,11 @@
+{
+  "topic": "Meeting Topic",
+  "room": "Meeting Room",
+  "datetime": "Date & Time",
+  "people": "People Attendant",
+  "applicant": "Applicant",
+  "other": "External Participants",
+  "companyname": "Company Name",
+  "contactto": "Contact Person",
+  "phone": "Phone Number"
+}

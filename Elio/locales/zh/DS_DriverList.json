@@ -1,0 +1,17 @@
+{
+  "export": "匯出檔案",
+  "delete": "刪除",
+  "enterTitle": "請輸入關鍵字",
+
+  "th-Sort": "排序",
+  "th-companyname": "公司名稱",
+  "th-drivername": "司機姓名",
+  "th-driverID": "身分證/居留證",
+  "th-driverPhone": "電話",
+  "th-driverEmail": "電子郵件",
+
+  "page": "每頁顯示 ",
+  "perpage": " 筆",
+
+  "alert_notallow": "無權限！"
+}

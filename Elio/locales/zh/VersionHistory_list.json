@@ -1,0 +1,41 @@
+{
+    "delete": "刪除",
+
+    "group": "分類名稱",
+    "filename": "檔案名稱",
+    "type": "排序",
+    "date": "日期",
+    "user": "人員",
+    "status": "狀態",
+    "version": "版本",
+
+    "uploadby": "上傳人",
+
+
+    "page": "每頁顯示",
+    "perpage": "筆",
+
+    "recordversion": "版本紀錄",
+    "datetime": "日期與時間",
+    "close": "關閉",
+
+    "recordstatus": {
+        "Pending": "等待中",
+        "Review": "審核中",
+        "Approved": "已批准",
+        "Rejected": "已拒絕",
+        "Download": "下載",
+        "View": "查看",
+        "Delete": "刪除",
+        "Getback": "恢復"
+    },
+
+    "all": "所有",
+    "menu_74": "操作手冊",
+    "menu_75": "客戶資料",
+    "menu_76": "F1文件",
+
+    
+    "alert_notallow": "您没有权限下载此文件！"
+
+}

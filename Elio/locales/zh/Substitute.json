@@ -1,0 +1,17 @@
+{
+  "browse": "瀏覽",
+  "archive": "存檔",
+  "delete": "刪除",
+  "reorganize": "重整",
+
+  "employee": "員工",
+  "agent": "代理人員",
+  "start_date": "起始日期",
+  "end_date": "結束日期",
+  "form": "表單",
+  "notes": "備註",
+  "cancel_delegation": "註銷代理",
+
+  "checkbox": "註銷代理"
+
+}

@@ -1,0 +1,27 @@
+{
+  "return": "Return",
+  "save": "Save",
+  "enable": "Enabled",
+  "room": "Meeting Room Name",
+  "avaible": "Weekly",
+  "mon": "Mon",
+  "tue": "Tue",
+  "web": "Wed",
+  "thu": "Thu",
+  "fri": "Fri",
+  "sar": "Sat",
+  "sun": "Sun",
+  "time": "Open Hours",
+  "capacity": "Capacity",
+  "number": "Enter numbers only",
+
+  "control_time": "The end time must be at least later than the start time",
+  "minute": "minutes.",
+  "error_time": "Invalid time format",
+  "valid_time": "The time must be within the allowed time range.",
+
+  "alert_timeend": "The end time must be at least later than the start time",
+  "alert_chooseroom": "Please enter the meeting room name",
+  "alert_exits": "The meeting room name already exists"
+
+}

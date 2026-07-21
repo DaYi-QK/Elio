@@ -1,0 +1,33 @@
+﻿{
+  "back": "Back",
+  "revise": "Revise",
+  "archive": "Archive",
+  "reorganize": "Reorganize",
+  "process_role": "Process role",
+
+  "direct_supervisor": "Direct Supervisor",
+  "department_supervisor": "Department Supervisor",
+  "department_position": "Department Position",
+  "department_member": "Department Member",
+  "employee": "Employee",
+
+  "label_type": "Label type",
+  "please_select": "Please select",
+  "yes_no": "1. Yes or No",
+  "agree_dis": "2. Agree or Disagree",
+
+  "notice": "※Please select the process item on the left, right-click the mouse on the corresponding position and fill in the appropriate process position",
+  "form_filler": "Form filler",
+  "deployment": "Deployment",
+  "close": "Close",
+  "str_of_sign": "String of signatures",
+  "finish": "Finish",
+  "insert": "Insert",
+  "remove": "Remove"
+
+
+
+
+
+
+}

@@ -1,0 +1,58 @@
+{
+  "save": "儲存",
+  "reject": "取消預約",
+  "confirm": "完成/已確認",
+
+  "bookingno": "預約編號",
+  "purpose": "拜訪目的",
+  "datetime": "日期與時間",
+  "meetpeople": "拜訪對象",
+  "room": "會議室",
+  "room.hintHours": "時段",
+
+
+  "company": "公司名稱",
+  "name": "聯絡人",
+  "phone": "聯絡電話",
+  "email": "E-mail",
+  "otherpeople": "同行人員",
+
+  "vehicletype": "車輛類型",
+  "vehiclecumber": "車牌號碼",
+  "customername": "客戶名稱",
+  "customerID": "證件號碼",
+  "customerIDhint": "※提供當天出入時要填寫的證件號碼（身分證／護照號碼）",
+  "note": "備註",
+  "IsTruck": "是否為卡車",
+
+
+
+  "welcome": " 先生/女士 您好",
+  "address": "地址",
+  "phonecompany": "聯絡電話 ",
+  "detail": "詳細資訊",
+  "date": "預約日期",
+  "time": "預約時間",
+  "status": "狀態 ",
+  "info": "到訪時，請出示以下畫面",
+  "send": "確認並發送郵件",
+
+  "subjectmail": "預約狀態更新",
+  "subjectcancel": "通知取消預約",
+  "sttcancel": "已取消",
+
+  "txtsuccess": "申請成功",
+  "close": "關閉",
+
+
+
+
+  "statusConfirm": "【狀態變更：已確認】",
+  "alert.emailSent": "郵件已成功發送",
+  "alert.emailFailed": "發送郵件失敗",
+
+  "email.invalid": "电子邮件格式错误！",
+  "email.duplicated": "邮件重复发送！"
+
+
+}

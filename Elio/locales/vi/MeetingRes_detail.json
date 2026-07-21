@@ -1,0 +1,127 @@
+{
+  "return": "Trở về",
+  "save": "Lưu",
+  "topic": "Chủ đề họp",
+  "cancel": "Hủy đặt lịch",
+  "done": "Hoàn tất/Đã xác nhận",
+  "sendmail": "Gửi Mail",
+
+  "room": "Phòng họp",
+  "room.hintDays": "Ngày khả dụng",
+  "room.hintHours": "Khung giờ",
+  "datetime": "Ngày & Giờ",
+  "people": "Người tham gia",
+  "applicant": "Người nội bộ",
+  "other": "Người khác",
+
+  "companyname": "Tên công ty",
+  "contactto": "Người liên hệ",
+  "phone": "Số điện thoại",
+  "participant": "Người đi cùng",
+
+  "choosecus": "Chọn khách hàng",
+  "IsLong": "Đặt phòng dài hạn",
+
+
+  "dow": {
+    "symbol": {
+      "1": "T2",
+      "2": "T3",
+      "3": "T4",
+      "4": "T5",
+      "5": "T6",
+      "6": "T7",
+      "7": "CN"
+    }
+  },
+
+
+  "weekday": {
+    "monday": "Thứ hai",
+    "tuesday": "Thứ ba",
+    "wednesday": "Thứ tư",
+    "thursday": "Thứ năm",
+    "friday": "Thứ sáu",
+    "saturday": "Thứ bảy",
+    "sunday": "Chủ nhật"
+  },
+
+
+  "email": "Email",
+  "customername": "Khách hàng",
+  "customerID": "CCCD/Hộ chiếu",
+  "vehicletype": "Loại xe",
+  "vehiclecumber": "Biển số",
+  "IsTruck": "Xe tải",
+  "note": "Ghi chú",
+
+
+    "processing": "Đang xử lý, vui lòng chờ...",
+
+
+    "selecttime": "Chọn thời gian",
+  "startdate": "Bắt đầu",
+     "enddate": "Kết thúc",
+  "toida": "Thời gian tối đa",
+  "3thang": "3 tháng",
+
+
+  "room.conflict": "⚠️ Phòng {{room}} đã có lịch {{start}}–{{end}}",
+  "room.invalid_day": "⚠️ Phòng bạn chọn không hoạt động trong ngày của khách hàng。",
+  "room.invalid_time": "⚠️ Thời gian đặt không nằm trong khung giờ hoạt động của phòng。",
+  "room.available_slots": "💡 Thời gian còn trống: ",
+
+
+  "alert_date": "Vui lòng chọn ngày trước khi tiếp tục.",
+
+
+  "cusbooking": "Danh sách khách hàng đặt lịch",
+  "search": "Nhập để tìm kiếm",
+
+
+  "mc-bookingid": "Mã booking",
+  "mc-bookingsubject": "Mục đích",
+  "mc-companyname": "Công ty",
+  "mc-bookingdate": "Ngày",
+  "mc-bookingtime": "Giờ",
+  "mc-meetpeople": "Người gặp",
+  "select": "Chọn",
+
+
+  "date_col": "Ngày",
+  "time_col": "Giờ",
+  "location_col": "Địa điểm",
+  "status_col": "Trạng thái",
+  "total_days": "Tổng số ngày",
+  "delete": "Xóa",
+
+  "listdate_period": "Danh sách các ngày trong khoảng thời gian",
+  "time": "Thời gian",
+  "date": "Ngày",
+  "close": "Đóng",
+  "status_canceled": "Đã hủy",
+    "review": "Xem xét",
+
+
+  "status_0": "Chờ xác nhận",
+  "status_1": "Đã xác nhận",
+  "status_2": "Đã hủy",
+  "status_3": "Chưa được duyệt",
+
+  "del_header": "Bạn có chắc chắn muốn hủy không?", 
+  "lbReason": "Lý do hủy",
+  "confirm": "Xác nhận",
+
+  "alert_success": "Hủy lịch thành công!",
+
+
+  "rev_header": "Xem xét phòng họp",
+  "lb_confirm": "Bạn có chắc chắn muốn duyệt phòng họp này không?",
+  "lb_alert": "※ Sau khi duyệt, nếu cần chỉnh sửa, phải gửi lại yêu cầu duyệt. Vui lòng xác nhận lại.",
+  "notapprove": "Không duyệt",
+  "approve": "Duyệt",
+
+  "null_date": "Ngày không được để trống",
+  "null_employee": "Người nội bộ không được để trống",
+  "null_time": "Thời gian không được để trống"
+}
