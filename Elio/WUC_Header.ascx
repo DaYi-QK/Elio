@@ -8,7 +8,7 @@
             <div class="bar2"></div>
             <div class="bar3"></div>
         </div>
-        <p class="text-white fw-bolder fs-25 d-inline-block align-middle mb-0">Trikeys25</p>
+        <p class="text-white fw-bolder fs-25 d-inline-block align-middle mb-0">Elio25</p>
     </div>
                 
     <div class="position-relative flex-fill">
@@ -20,7 +20,7 @@
 
     <div>
         <a href="#" class="pe-2"><img src="images/user.png"  width="28"/></a> 
-        <p class="username fs-20 fw-bold d-inline-block mb-0"><asp:Literal ID="Lit_UserName" runat="server"></asp:Literal></p>
+        <p class="username fs-20 fw-bold d-inline-block mb-0" style="color:white"><asp:Literal ID="Lit_UserName" runat="server"></asp:Literal></p>
         <a href="#" class="ps-3"><img src="images/consult.png" width="28" /></a> 
     </div>
 </header>
